@@ -5,6 +5,6 @@ Notes:
 3. Meeting participants: Marandi, Melika, Sahar, Noshin, Di
 
 INTRODUCTION
-This is the planning meeting report for Sprint 1 of the Traveling Web Application project. During this meeting, the meeting agenda; user stories (epics); tasks estimation; assigning tasks; sprint backlog; risks estimation were discussed. And this report contains the project description; team description; and artifacts and learning planning are illustrated in the report as well.
+This is the planning meeting report for Sprint 1 of the Traveling Web Application project. During this meeting, meeting agenda; tasks estimation; planning; risks estimation were discussed. And this report contains the project description; team description; and artifacts and learning planning as well.
 
 Team & Members Description
