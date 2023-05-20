@@ -44,7 +44,7 @@ Table 4. Team member's working schedule (hrs/day)
 ### Sprint Backlog & Assigning Tasks
 Table 5. Sprint backlog and tasks
 
-<img width="689" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/95308563-d400-4ba8-83a7-ad7477bf0e47">
+<img width="688" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/80b4b9dd-8091-4f9a-b2f5-8cc37602843b">
 
 ### Risk Estimation
 Table 6. risk estimation
