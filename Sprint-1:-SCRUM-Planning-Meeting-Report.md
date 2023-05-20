@@ -17,28 +17,40 @@ General information contains the project description, epics analysis, and the te
 A ‘Concordia Travel Web Application’ is required in this project. The project requires the team to realize these functions: customers can create their own travelling packages that includes different components; allows customers to browse and book travel packages that includes flights, hotels, and activities; the system allows customers to create their own accounts, review and modify their bookings when they have a need.
 ### Epics Analysis
 This section includes the discussion about the difficulty level of each epic, the priority of each epic, and the sprint for its corresponding epics, which is shown in the table below.
+
 <img width="489" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/bca91752-bbbe-409a-94a3-80f285e256d5">
+
 ### Team & Members Description
 Team information:
 Team name: Noname
 Motto: Innovation in motion
 Goals: To create a user-friendly web travel application that allows customers to customize their dream vacations.
 Below is the table about the information of each team member:
+
 <img width="599" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/b683f6e8-1c71-489e-a392-4e9962407c43">
+
 ## INFORMATION FOR SPRINT 1
 This section introduces the tasks the team plans to complete during the sprint 1. The epics selected to complete during the sprint 1 is discussed firstly; and then a tasks estimation is introduced; furthermore, the working schedule of each team member is made, and individual tasks is assigned as well; at last, a risks estimation is described.
 ### 2.1 Tasks Estimation
 table 3. Tasks estimation
+
 <img width="596" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/fb0a29cc-6311-4e4f-a79c-b061b7c9b4bc">
+
 ### Working Schedule
 Table 4. Team member's working schedule (hrs/day)
+
 <img width="622" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/cef6d645-787f-447f-9325-486d934022df">
+
 ### Sprint Backlog & Assigning Tasks
 Table 5. Sprint backlog and tasks
+
 <img width="689" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/95308563-d400-4ba8-83a7-ad7477bf0e47">
+
 ### Risk Estimation
 Table 6. risk estimation
+
 <img width="686" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/63250600-774b-4a57-a577-447ab8344236">
+
 ## LIST OF TOOLS & LEARNING
 Setup tools:
 Here, the tools for each part in the project are identified. Although, they may be changed as the project goes further.
