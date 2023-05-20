@@ -27,6 +27,6 @@ SCRUM Master: Lelia
 Attendance: Lelia, Sahar, Melika, Noshin, Di
 
 Di - Reports:
-* Yesterday: Got familiar with the task after the group meeting, and was learning 'Web developement in Python Flask'
+* Yesterday: Got familiar with the task after the group meeting, and was learning 'Web development in Python Flask'
 * Today: trying to code the class and functions of Epic 1 (the functions about representing, modifying, and creating packages), keep learning Flask and Front-end coding methods.
 * Blockers: None
