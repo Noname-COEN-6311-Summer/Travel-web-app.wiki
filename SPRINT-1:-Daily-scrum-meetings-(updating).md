@@ -31,6 +31,15 @@ Di - Reports:
 * Today: trying to code the class and functions of Epic 1 (the functions about representing, modifying, and creating packages), keep learning Flask and Front-end coding methods.
 * Blockers: None
 
+
+Sahar - Reports:
+
+*Yesterday, I focused on project planning, creating our planning report, and familiarizing myself with GitHub's functionalities, including the Wiki feature.
+
+*Today, I reviewed our planning report and examined the details of Epic 1, which involves creating classes for travel packages, flights, hotels, and activities. Additionally, I dedicated time to studying relevant Udemy classes on Python, HTML, and CSS for web page development.
+
+*No blockers were encountered during these activities.
+
 ### Sprint1, day 3
 
 Date: 23/05/21
@@ -88,3 +97,4 @@ we have the meeting today and discuss about to write the report ,
 and also a bit discuss about our template,
 and speak about our sprint 1 
  
+
