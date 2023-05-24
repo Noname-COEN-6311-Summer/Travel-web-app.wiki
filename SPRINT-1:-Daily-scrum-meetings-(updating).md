@@ -81,3 +81,9 @@ Di - Reports:
 * Yesterday:
 * Today:
 * Blockers: 
+
+Sahar - reports:
+we have the meeting today and discuss about to write the report , 
+and also a bit discuss about our template,
+and speak about our sprint 1 
+ 
