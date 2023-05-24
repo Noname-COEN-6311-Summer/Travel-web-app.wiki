@@ -52,7 +52,7 @@ Di - Reports:
 
 Date: 23/05/23
 
-Location: Google meeting
+Location: Studying room, 3rd floor, JMSB building
 
 Project: Sprint 1
 
