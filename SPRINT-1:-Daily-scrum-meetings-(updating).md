@@ -30,3 +30,54 @@ Di - Reports:
 * Yesterday: Got familiar with the task after the group meeting, and was learning 'Web development in Python Flask'
 * Today: trying to code the class and functions of Epic 1 (the functions about representing, modifying, and creating packages), keep learning Flask and Front-end coding methods.
 * Blockers: None
+
+### Sprint1, day 3
+
+Date: 23/05/21
+
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Lelia
+
+Attendance: Lelia, Sahar, Melika, Noshin, Di
+
+Di - Reports:
+* Yesterday: was learning the full-stack web developer method, and building the class and functions of Epic 1.
+* Today: trying to improve and troubleshoot the code in Epic 1.
+* Blockers: The link between HTML and Python by using Flask @app.route
+
+### Sprint1, day 4
+
+Date: 23/05/23
+
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Lelia
+
+Attendance: Lelia, Sahar, Melika, Noshin, Di
+
+Di - Reports:
+* Yesterday: had improved and troubleshot the code of Epic1
+* Today: coding the Epic 4 part that relates to the creation of travel packages and the total price calculation.
+* Blockers: 1. Still have some problems with Epic1 such as storing packages; 2. The tasks about coding the backend code in python while completing the interaction interface on the website.
+
+### Sprint1, day 5
+
+Date: 23/05/24
+
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Lelia
+
+Attendance: Lelia, Sahar, Melika, Noshin, Di
+
+Di - Reports:
+* Yesterday:
+* Today:
+* Blockers: 
