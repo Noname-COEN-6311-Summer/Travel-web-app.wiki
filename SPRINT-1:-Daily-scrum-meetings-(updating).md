@@ -33,12 +33,16 @@ Di - Reports:
 
 
 Sahar - Reports:
+* Yesterday, I focused on project planning, creating our planning report, and familiarizing myself with GitHub's functionalities, including the Wiki feature.
+* Today, I reviewed our planning report and examined the details of Epic 1, which involves creating classes for travel packages, flights, hotels, and activities. Additionally, I dedicated time to studying relevant Udemy classes on Python, HTML, and CSS for web page development.
+* No blockers were encountered during these activities.
 
-*Yesterday, I focused on project planning, creating our planning report, and familiarizing myself with GitHub's functionalities, including the Wiki feature.
 
-*Today, I reviewed our planning report and examined the details of Epic 1, which involves creating classes for travel packages, flights, hotels, and activities. Additionally, I dedicated time to studying relevant Udemy classes on Python, HTML, and CSS for web page development.
+Melika - Reports:
+* Yesterday, our team came together to collaborate on project planning. We held a productive session where we wrote our plan, selected the epic for Sprint One, and defined its user stories. Additionally, I took the opportunity to familiarize myself with GitHub and the wiki functionality, ensuring that our team can effectively collaborate and document our progress.
+* Today:  focused on expanding my skills by diving into tutorials on HTML, CSS, and Python. These essential languages are crucial for building web pages for our travel booking system. Alongside the tutorials, I actively engaged in coding exercises to put my learning into practice.
+* Blockers:  encountered a blocker during my progress. I'm currently facing an issue running Flask, preventing me from obtaining the expected results of my test code on localhost. I will investigate and resolve this issue promptly to ensure smooth development and testing.
 
-*No blockers were encountered during these activities.
 
 ### Sprint1, day 3
 
