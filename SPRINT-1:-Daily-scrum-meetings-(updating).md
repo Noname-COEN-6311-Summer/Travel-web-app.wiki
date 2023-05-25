@@ -61,6 +61,11 @@ Di - Reports:
 * Today: trying to improve and troubleshoot the code in Epic 1.
 * Blockers: The link between HTML and Python by using Flask @app.route
 
+Melika - Reports:
+* Yesterday: I dedicated my time to a web application development course, with a particular focus on the backend using Python and Flask. I learned about creating classes for epic one and four and worked on tasks related to backend development.
+*Today: I continued my focus on developing the backend part of the web application. Specifically, I concentrated on creating classes for epic one and four, ensuring their functionality aligns with the project requirements. Additionally, I explored a Udemy tutorial on web development using Python and JavaScript to expand my knowledge in these areas.
+* No Blockers
+
 ### Sprint1, day 4
 
 Date: 23/05/23
@@ -77,6 +82,11 @@ Di - Reports:
 * Yesterday: had improved and troubleshot the code of Epic1
 * Today: coding the Epic 4 part that relates to the creation of travel packages and the total price calculation.
 * Blockers: 1. Still have some problems with Epic1 such as storing packages; 2. The tasks about coding the backend code in python while completing the interaction interface on the website.
+
+Melika - Reports: 
+* Yesterday: I made significant progress by coding the backend part for epic one and four. After completing the coding, I conducted thorough testing and successfully ran the backend components without any issues.
+* Today: I will shift my focus towards the front-end development of the web application. Using HTML and CSS, I will begin coding the necessary components to create an engaging and user-friendly interface. To enhance my skills in this area, I plan to continue watching tutorial videos that provide deeper insights into front-end development.
+Blockers: There are currently no blockers
 
 ### Sprint1, day 5
 
@@ -104,4 +114,6 @@ and speak about our sprint 1
 Noshin - reports:
 
 We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
+
+Melika - Reports:
 
