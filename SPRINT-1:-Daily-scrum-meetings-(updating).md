@@ -100,5 +100,8 @@ Sahar - reports:
 we have the meeting today and discuss about to write the report , 
 and also a bit discuss about our template,
 and speak about our sprint 1 
- 
+
+Noshin - reports:
+
+We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
 
