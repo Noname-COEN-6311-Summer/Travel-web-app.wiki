@@ -117,3 +117,11 @@ We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks 
 
 Melika - Reports:
 
+### Sprint1, day 6
+Date: 25/05/24
+
+Noshin - Reports:
+
+*Yesterday: Drew the UML class diagram of Epic1 (Package Management)
+*Today: Start implementing the backend code of Epic1. 
+
