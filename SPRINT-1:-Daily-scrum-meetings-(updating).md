@@ -55,7 +55,7 @@ Location: Google meeting
 
 Project: Sprint 1
 
-SCRUM Master: Lelia
+SCRUM Master: Leila
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
@@ -80,7 +80,7 @@ Location: Studying room, 3rd floor, JMSB building
 
 Project: Sprint 1
 
-SCRUM Master: Lelia
+SCRUM Master: Leila
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
