@@ -122,7 +122,6 @@ Date: 23/05/25
 
 Noshin - Reports:
 
-*Yesterday: Drew the UML class diagram of Epic1 (Package Management).
-
-*Today: Start implementing the backend code of Epic1. 
+* Yesterday: Drew the UML class diagram of Epic1 (Package Management).
+* Today: Start implementing the backend code of Epic1. 
 
