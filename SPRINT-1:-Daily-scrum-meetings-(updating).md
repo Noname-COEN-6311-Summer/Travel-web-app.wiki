@@ -4,7 +4,7 @@ Date: 23/05/19
 
 Location: Studying room, 3rd floor, JMSB building
 
-Attendances: Lelia, Sahar, Melika, Noshin, Di
+Attendances: Leila, Sahar, Melika, Noshin, Di
 
 Absent: none
 
@@ -22,7 +22,7 @@ Location: Google meeting
 
 Project: Sprint 1
 
-SCRUM Master: Lelia
+SCRUM Master: Leila
 
 Attendance: Lelia, Sahar, Melika, Noshin, Di
 
@@ -112,7 +112,7 @@ Di - Reports:
 
 Sahar - reports:
 
-we have the meeting today and discuss about to write the report , 
+we have the meeting today and discuss about to write the report, 
 and also a bit discuss about our template,
 and speak about our sprint 1 
 
@@ -122,7 +122,7 @@ Noshin - reports:
 Melika - Reports:
 * Yesterday: I encountered an error while attempting to run and test my HTML and CSS code. However, I sought assistance from a team member and managed to resolve the issue. 
 * Today: Try to start reading some resources about UML and draw our project UML
-* Blockers: Some error in HTML CSS code.
+* Blockers: Some errors in HTML CSS code.
 
 ### Sprint1, day 6
 Date: 23/05/25
