@@ -69,6 +69,8 @@ Melika - Reports:
 *Today: I continued my focus on developing the backend part of the web application. Specifically, I concentrated on creating classes for epic one and four, ensuring their functionality aligns with the project requirements. Additionally, I explored a Udemy tutorial on web development using Python and JavaScript to expand my knowledge in these areas.
 * No Blockers
 
+Noshin - Reports: 
+
 ### Sprint1, day 4
 
 Date: 23/05/23
@@ -109,14 +111,12 @@ Di - Reports:
 * Blockers: 
 
 Sahar - reports:
-
 we have the meeting today and discuss about to write the report , 
 and also a bit discuss about our template,
 and speak about our sprint 1 
 
 Noshin - reports:
-
-We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
+* We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
 
 Melika - Reports:
 
@@ -124,7 +124,6 @@ Melika - Reports:
 Date: 23/05/25
 
 Noshin - Reports:
-
 * Yesterday: Drew the UML class diagram of Epic1 (Package Management).
 * Today: Start implementing the backend code of Epic1. 
 
