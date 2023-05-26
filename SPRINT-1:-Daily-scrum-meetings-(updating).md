@@ -24,7 +24,7 @@ Project: Sprint 1
 
 SCRUM Master: Leila
 
-Attendance: Lelia, Sahar, Melika, Noshin, Di
+Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
 * Yesterday: Got familiar with the task after the group meeting, and was learning 'Web development in Python Flask'
