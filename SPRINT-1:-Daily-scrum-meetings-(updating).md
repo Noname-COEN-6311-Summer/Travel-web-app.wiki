@@ -120,6 +120,9 @@ Noshin - reports:
 * We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
 
 Melika - Reports:
+* Yesterday: I encountered an error while attempting to run and test my HTML and CSS code. However, I sought assistance from a team member and managed to resolve the issue. 
+* Today: Try to start reading some resources about UML and draw our project UML
+* Blockers: Some error in HTML CSS code.
 
 ### Sprint1, day 6
 Date: 23/05/25
