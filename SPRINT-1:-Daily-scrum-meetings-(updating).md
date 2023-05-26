@@ -131,3 +131,8 @@ Noshin - Reports:
 * Yesterday: Drew the UML class diagram of Epic1 (Package Management).
 * Today: Start implementing the backend code of Epic1. 
 
+### Sprint1, day 7
+Date: 23/05/26
+
+Noshin - Reports:
+* Today: Implementing the frontend code with HTML and CSS. 
