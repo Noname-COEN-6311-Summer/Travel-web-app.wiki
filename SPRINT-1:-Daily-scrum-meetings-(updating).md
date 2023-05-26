@@ -93,6 +93,10 @@ Melika - Reports:
 * Today: I will shift my focus towards the front-end development of the web application. Using HTML and CSS, I will begin coding the necessary components to create an engaging and user-friendly interface. To enhance my skills in this area, I plan to continue watching tutorial videos that provide deeper insights into front-end development.
 Blockers: There are currently no blockers
 
+Noshin - Reports:
+* Yesterday: Learning about Web application with Python. Watched several tutorials and videos. 
+* Today: Start working with "User Story". Trying to to learn how to create a proper user story and how to write it and its criteria. 
+
 ### Sprint1, day 5
 
 Date: 23/05/24
