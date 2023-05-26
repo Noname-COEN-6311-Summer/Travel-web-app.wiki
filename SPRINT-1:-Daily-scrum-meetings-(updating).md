@@ -57,7 +57,7 @@ Project: Sprint 1
 
 SCRUM Master: Lelia
 
-Attendance: Lelia, Sahar, Melika, Noshin, Di
+Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
 * Yesterday: was learning the full-stack web developer method, and building the class and functions of Epic 1.
@@ -81,7 +81,7 @@ Project: Sprint 1
 
 SCRUM Master: Lelia
 
-Attendance: Lelia, Sahar, Melika, Noshin, Di
+Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
 * Yesterday: had improved and troubleshot the code of Epic1
@@ -101,9 +101,9 @@ Location: Google meeting
 
 Project: Sprint 1
 
-SCRUM Master: Lelia
+SCRUM Master: Leila
 
-Attendance: Lelia, Sahar, Melika, Noshin, Di
+Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
 * Yesterday:
