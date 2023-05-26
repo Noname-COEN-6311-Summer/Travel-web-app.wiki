@@ -43,6 +43,9 @@ Melika - Reports:
 * Today:  focused on expanding my skills by diving into tutorials on HTML, CSS, and Python. These essential languages are crucial for building web pages for our travel booking system. Alongside the tutorials, I actively engaged in coding exercises to put my learning into practice.
 * Blockers:  encountered a blocker during my progress. I'm currently facing an issue running Flask, preventing me from obtaining the expected results of my test code on localhost. I will investigate and resolve this issue promptly to ensure smooth development and testing.
 
+Noshin - Reports:
+* Yesterday: We had a team meeting at Jhon Molson. 
+* Today: Getting familiar with Flask as the team has decided the work with Flask.
 
 ### Sprint1, day 3
 
