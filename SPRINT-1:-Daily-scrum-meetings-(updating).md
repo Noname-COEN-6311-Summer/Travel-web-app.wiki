@@ -70,6 +70,7 @@ Melika - Reports:
 * No Blockers
 
 Noshin - Reports: 
+* Today: Start watching an Udamy Course on creating web application with python as I don't have much experience on python.  
 
 ### Sprint1, day 4
 
