@@ -116,13 +116,12 @@ Di - Reports:
 * Blockers: 
 
 Sahar - reports:
-
-we have the meeting today and discuss about to write the report, 
+* we have the meeting today and discuss about to write the report, 
 and also a bit discuss about our template,
 and speak about our sprint 1 
 
 Noshin - reports:
-* We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
+* Today: We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
 
 Melika - Reports:
 * Yesterday: I encountered an error while attempting to run and test my HTML and CSS code. However, I sought assistance from a team member and managed to resolve the issue. 
