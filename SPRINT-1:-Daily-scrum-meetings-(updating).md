@@ -123,9 +123,9 @@ SCRUM Master: Leila
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
-* Yesterday:
-* Today:
-* Blockers: 
+* Yesterday: was completing the information store method by using sqlite3 package
+* Today: trying to display the customize packages order information in the .html form; adjusting the displaying effect on the website. 
+* Blockers: database method, sqlite3 package learning.
 
 Sahar - reports:
 * we have the meeting today and discuss about to write the report, 
@@ -143,6 +143,14 @@ Melika - Reports:
 ### Sprint1, day 6
 Date: 23/05/25
 
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
 Noshin - Reports:
 * Yesterday: Drew the UML class diagram of Epic1 (Package Management).
 * Today: Start implementing the backend code of Epic1. 
@@ -152,9 +160,21 @@ sahar reports:
 *today : me and my friends try to drawing diagram UML and also study more about frontend.
 * No blockers
 
+Di - Reports:
+* Yesterday: information store method completion, the home website displaying effect adjustment.
+* Today: building method about customize packages modifying in 'PackageManage' class. Perfect the Package representation effect on the homepage 'index.html'
+* Blockers: the frustration about making the link between the searching function and the displayed packages.
 
 ### Sprint1, day 7
 Date: 23/05/26
+
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
 * Today: Implementing the frontend code with HTML and CSS. 
@@ -162,3 +182,8 @@ Noshin - Reports:
 
 sahar _report:
 * today : we have meeting and talk about frontend 
+
+Di - Reports:
+* Yesterday: was doing modify method creation, and the pre-made packages displaying.
+* Today: building the searching function, making the relations between search keywords and the pre-made packages, which makes the user can jump to the target website by typing down the destination. As far as now, the coding part of Sprint 1 is completed.
+* Blockers: getting familiar with the right way about UML diagram drawing and its corresponding drawing rules.
