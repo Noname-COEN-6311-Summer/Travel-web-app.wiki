@@ -1,6 +1,6 @@
 # SPRINT 1: Daily scrum meetings (updating)
 ### Sprint1, day 1
-Date: 23/05/19
+Date: 23/05/18
 
 Location: Studying room, 3rd floor, JMSB building
 
