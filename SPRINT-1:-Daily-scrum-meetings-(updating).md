@@ -187,3 +187,18 @@ Di - Reports:
 * Yesterday: was doing modify method creation, and the pre-made packages displaying.
 * Today: building the searching function, making the relations between search keywords and the pre-made packages, which makes the user can jump to the target website by typing down the destination. As far as now, the coding part of Sprint 1 is completed.
 * Blockers: getting familiar with the right way about UML diagram drawing and its corresponding drawing rules.
+
+### Sprint1, day 8
+Date: 23/05/27
+
+Location: Google meeting
+
+Project: Sprint 1
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Di-report:
+* Yesterday: was completing the coding part about epic1 & 4 in SPRINT 1, and learning UML diagram drawing rules.
+* Today: Organizing and summarizing the work I have done so far, communicating with teammates, and talking about the reports.
