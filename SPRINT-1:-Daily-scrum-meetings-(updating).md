@@ -72,6 +72,12 @@ Melika - Reports:
 Noshin - Reports: 
 * Today: Start watching an Udamy Course on creating web application with python as I don't have much experience on python.  
 
+sahar _ report:
+
+*yesterday: I reviewed all classes of the project  ,flights, hotels, and activities and more study about python in udemy classes.
+*today: As yesterday I start some Udemy classes of python, CSS I continue them and decided to Learn more about them.
+* No blockers
+
 ### Sprint1, day 4
 
 Date: 23/05/23
@@ -97,6 +103,12 @@ Blockers: There are currently no blockers
 Noshin - Reports:
 * Yesterday: Learning about Web application with Python. Watched several tutorials and videos. 
 * Today: Start working with "User Story". Trying to to learn how to create a proper user story and how to write it and its criteria. 
+
+sahar_report:
+* yesterday : I have a very good progress in python classes and CSS.
+* today : I try to learning code of HTML and have a meeting with my friends to speak more about diagrams.
+*No blockers 
+
 
 ### Sprint1, day 5
 
@@ -135,8 +147,18 @@ Noshin - Reports:
 * Yesterday: Drew the UML class diagram of Epic1 (Package Management).
 * Today: Start implementing the backend code of Epic1. 
 
+sahar reports:
+* yesterday : we have group meeting to talk about project.
+*today : me and my friends try to drawing diagram UML and also study more about frontend.
+* No blockers
+
+
 ### Sprint1, day 7
 Date: 23/05/26
 
 Noshin - Reports:
 * Today: Implementing the frontend code with HTML and CSS. 
+
+
+sahar _report:
+* today : we have meeting and talk about frontend 
