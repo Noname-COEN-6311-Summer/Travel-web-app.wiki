@@ -202,3 +202,7 @@ Attendance: Leila, Sahar, Melika, Noshin, Di
 Di-report:
 * Yesterday: was completing the coding part about epic1 & 4 in SPRINT 1, and learning UML diagram drawing rules.
 * Today: Organizing and summarizing the work I have done so far, communicating with teammates, and talking about the reports.
+
+Noshin - Reports:
+* Yesterday: Met with other teammates and we have completed implementing the code of Epic1 and Epic4. 
+* Today: We had an online meeting where we discussed writing our Sprint 1 project report. I am working on writing the retrospective report. 
