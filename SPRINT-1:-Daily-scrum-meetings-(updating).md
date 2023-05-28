@@ -172,6 +172,11 @@ Di - Reports:
 * Today: building method about customize packages modifying in 'PackageManage' class. Perfect the Package representation effect on the homepage 'index.html'
 * Blockers: the frustration about making the link between the searching function and the displayed packages.
 
+Melika - Reports:
+* Yesterday: Implemented enhancements and optimizations to the Python backend code, along with leveraging UML resources and collaborating with Lucichart, to improve the overall development process.
+* Today: Developing a method within the 'PackageManager' class to customize package modifications.
+
+
 ### Sprint1, day 7
 Date: 23/05/26
 
@@ -196,6 +201,10 @@ Di - Reports:
 * Today: building the searching function, making the relations between search keywords and the pre-made packages, which makes the user can jump to the target website by typing down the destination. As far as now, the coding part of Sprint 1 is completed.
 * Blockers: getting familiar with the right way about UML diagram drawing and its corresponding drawing rules.
 
+Melika - Reports:
+* Yesterday: have been working on creating a method to handle package modifications and to improve the display of homepage.
+* Today: developing a search function.
+
 ### Sprint1, day 8
 Date: 23/05/27
 
@@ -213,7 +222,12 @@ Di-report:
 
 Noshin - Reports:
 * Yesterday: Met with other teammates and we have completed implementing the code of Epic1 and Epic4. 
-* Today: We had an online meeting where we discussed writing our Sprint 1 project report. I am working on writing the retrospective report. 
+* Today: We had an online meeting where we discussed writing our Sprint 1 project report. I am working on writing the retrospective report.
+
+Melika - Reports:
+* Yesterday: We have reviewed each other's code for epic 1 and 4, and we have merged them together. The merged code has been uploaded to the wiki for documentation.
+* Today: We are engaging in communication with our team members, discussing the reports, and commencing the process of writing.
+*Blockers: We are unsure about the structure to follow when writing our retrospective report.
 
 ### Sprint1, day 9
 Date: 23/05/28
@@ -232,3 +246,7 @@ Noshin - report:
 
 Di - report:
 * Today: adjusting the classes of the code, re-drawing the UML diagram, and writing reports.
+
+Melika - Reports:
+* Yesterday: communication with our team members about reports.
+* Today: making improvements and working on writing the reports.
