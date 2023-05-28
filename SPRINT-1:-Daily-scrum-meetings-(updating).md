@@ -72,7 +72,7 @@ Di - Reports:
 
 Melika - Reports:
 * Yesterday: I dedicated my time to a web application development course, with a particular focus on the backend using Python and Flask. I learned about creating classes for epic one and four and worked on tasks related to backend development.
-*Today: I continued my focus on developing the backend part of the web application. Specifically, I concentrated on creating classes for epic one and four, ensuring their functionality aligns with the project requirements. Additionally, I explored a Udemy tutorial on web development using Python and JavaScript to expand my knowledge in these areas.
+* Today: I continued my focus on developing the backend part of the web application. Specifically, I concentrated on creating classes for epic one and four, ensuring their functionality aligns with the project requirements. Additionally, I explored a Udemy tutorial on web development using Python and JavaScript to expand my knowledge in these areas.
 * No Blockers
 
 Noshin - Reports: 
