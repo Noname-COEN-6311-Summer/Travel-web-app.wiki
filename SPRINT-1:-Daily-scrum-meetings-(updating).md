@@ -1,6 +1,6 @@
 # SPRINT 1: Daily scrum meetings (updating)
 ### Sprint1, day 1
-Date: 23/05/18
+Date: 23/05/19
 
 Location: Studying room, 3rd floor, JMSB building
 
@@ -47,6 +47,11 @@ Noshin - Reports:
 * Yesterday: We had a team meeting at Jhon Molson. 
 * Today: Getting familiar with Flask as the team has decided the work with Flask.
 
+Leila -Reports:
+*Yesterday: Getting to know what is required in the reports and which epics to choose to start the project. complete the planning report and watch some sample videos on web development with Python. 
+*Today: I started practicing coding in the Pycharm environment. I have also learned some codes in HTML, and CSS environments.
+*Blockers: Python is not installed properly due to the Windows version of my laptop. I'll try to find a solution as soon as possible. 
+
 ### Sprint1, day 3
 
 Date: 23/05/21
@@ -77,6 +82,7 @@ sahar _ report:
 *yesterday: I reviewed all classes of the project  ,flights, hotels, and activities and more study about python in udemy classes.
 *today: As yesterday I start some Udemy classes of python, CSS I continue them and decided to Learn more about them.
 * No blockers
+
 
 ### Sprint1, day 4
 
