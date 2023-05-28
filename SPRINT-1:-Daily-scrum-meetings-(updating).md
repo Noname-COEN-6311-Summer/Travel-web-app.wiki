@@ -229,3 +229,6 @@ Attendance: Leila, Sahar, Melika, Noshin, Di
 Noshin - report:
 * Yesterday: Completed writing our Sprint 1 project report.
 * Today: Trying to convert our previous user story into Smart User Story.  
+
+Di - report:
+* Today: adjusting the classes of the code, re-drawing the UML diagram, and writing reports.
