@@ -184,6 +184,7 @@ SCRUM Master: Leila
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
+* YesterDay: Completed drawing the UML class diagram of sprint 1 (epic 1 and epic 4). 
 * Today: Implementing the frontend code with HTML and CSS. 
 
 
