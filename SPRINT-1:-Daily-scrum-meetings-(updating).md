@@ -214,3 +214,18 @@ Di-report:
 Noshin - Reports:
 * Yesterday: Met with other teammates and we have completed implementing the code of Epic1 and Epic4. 
 * Today: We had an online meeting where we discussed writing our Sprint 1 project report. I am working on writing the retrospective report. 
+
+### Sprint1, day 9
+Date: 23/05/28
+
+Location: Library Building 4th floor
+
+Project: Sprint 1
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Noshin - report:
+* Yesterday: Completed writing our Sprint 1 project report.
+* Today: Trying to convert our previous user story into Smart User Story.  
