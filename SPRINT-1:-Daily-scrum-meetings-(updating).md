@@ -49,11 +49,9 @@ Noshin - Reports:
 
 Leila -Reports:
 
-*Yesterday: Getting to know what is required in the reports and which epics to choose to start the project. complete the planning report and watch some sample videos on web development with Python. 
-
-*Today: I started practicing coding in the Pycharm environment. I have also learned some codes in HTML, and CSS environments.
-
-*Blockers: Python is not installed properly due to the Windows version of my laptop. I'll try to find a solution as soon as possible. 
+* Yesterday: Getting to know what is required in the reports and which epics to choose to start the project. complete the planning report and watch some sample videos on web development with Python. 
+* Today: I started practicing coding in the Pycharm environment. I have also learned some codes in HTML, and CSS environments.
+* Blockers: Python is not installed properly due to the Windows version of my laptop. I'll try to find a solution as soon as possible. 
 
 ### Sprint1, day 3
 
