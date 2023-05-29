@@ -21,5 +21,6 @@ Date: 05/28/23
 * Clear each team member's tasks
 
 ### Identify improvements for the next sprint (Retrospective goals):
-* 
+* Clarify the Epic requirements,
+* Organize the possible relations between each user story.
 ### Cycle time:
