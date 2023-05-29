@@ -17,3 +17,6 @@ In Sprint 1, the epic 1 and epic 4 are selected as the missions. The team had co
 ### Requirements have been met:
 
 <img width="439" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/854b2d45-2554-458f-895e-10db629e090f">
+
+### Consideration of the next steps
+* update and revise the functionality in Package Management Epic 1 while pursuing Sprint 2.
