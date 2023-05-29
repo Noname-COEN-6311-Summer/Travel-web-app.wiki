@@ -1,0 +1,1 @@
+The required reports (Sprint Planning meeting, SCRUM daily report, Sprint review, Sprint retrospective) of each Sprint will be organized here.
