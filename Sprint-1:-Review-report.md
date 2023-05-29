@@ -20,6 +20,7 @@ In Sprint 1, the epic 1 and epic 4 are selected as the missions. The team had co
 
 ### Burn-down chart of Sprint 1
 
+<img width="769" alt="Screenshot 2023-05-29 at 1 29 14 AM" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/988dfb15-8279-41bf-b879-f072e2a32fa7">
 
 ### Consideration of the next steps
 * update and revise the functionality in Package Management Epic 1 while pursuing Sprint 2.
