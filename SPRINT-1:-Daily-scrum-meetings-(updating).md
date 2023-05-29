@@ -49,8 +49,8 @@ Noshin - Reports:
 
 Leila -Reports:
 
-* Yesterday: Getting to know what is required in the reports and which epics to choose to start the project. complete the planning report and watch some sample videos on web development with Python. 
-* Today: I started practicing coding in the Pycharm environment. I have also learned some codes in HTML, and CSS environments.
+* Yesterday: Getting to know what is required in the reports and which epics to choose to start the project. completed the planning report and watched some sample videos on web development with Python. 
+* Today: I start practicing coding in the Pycharm environment. I have also learned some codes in HTML, and CSS environments.
 * Blockers: Python is not installed properly due to the Windows version of my laptop. I'll try to find a solution as soon as possible. 
 
 ### Sprint1, day 3
@@ -85,7 +85,7 @@ Sahar _ Report:
 * No blockers
 
 Leila - Report
-* Yesterday: I try to solve the Python problem on my laptop. I coded some practice examples for HTML and CSS. 
+* Yesterday: I tried to solve the Python problem on my laptop. I coded some practice examples for HTML and CSS. 
 * Today: Start implementing the search functionality for travel packages based on destination.
 * Blockers: I'm not sure what's the problem, it maybe because of the version of installed Python or the Flask part. I don't have a lot of experience, so I try to understand the connection.
 
@@ -123,7 +123,7 @@ Sahar_report:
 
 Leila-Reports
 
-* Yesterday: Improvements in how to find coding connections and try to implement some parts for Epic 1.
+* Yesterday: Improvements in how to find coding connections and tried to implement some parts for Epic 1.
 * Today: Discuss with groupmates to find some solutions to the issues. I'm going to watch some videos on the backend part to improve my coding skill.
 
 
