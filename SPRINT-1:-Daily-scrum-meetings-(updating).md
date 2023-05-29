@@ -76,18 +76,23 @@ Melika - Reports:
 * No Blockers
 
 Noshin - Reports: 
-* Today: Start watching an Udamy Course on creating web application with python as I don't have much experience on python.  
+* Today: Start watching an Udamy Course on creating a web application with Python as I don't have much experience with python.  
 
-sahar _ report:
+Sahar _ Report:
 
-*yesterday: I reviewed all classes of the project  ,flights, hotels, and activities and more study about python in udemy classes.
-*today: As yesterday I start some Udemy classes of python, CSS I continue them and decided to Learn more about them.
+* Yesterday: I reviewed all classes of the project, flights, hotels, activities, and more studies about python in udemy classes.
+* Today: As yesterday I start some Udemy classes of python, CSS I continue them and decided to Learn more about them.
 * No blockers
+
+Leila - Report
+* Yesterday: I try to solve the Python problem on my laptop. I coded some practice examples for HTML and CSS. 
+* Today: Start implementing the search functionality for travel packages based on destination.
+* Blockers: I'm not sure what's the problem, it maybe because of the version of installed Python or the Flask part. I don't have a lot of experience, so I try to understand the connection.
 
 
 ### Sprint1, day 4
 
-Date: 23/05/23
+Date: 23/05/22
 
 Location: Studying room, 3rd floor, JMSB building
 
@@ -105,16 +110,21 @@ Di - Reports:
 Melika - Reports: 
 * Yesterday: I made significant progress by coding the backend part for epic one and four. After completing the coding, I conducted thorough testing and successfully ran the backend components without any issues.
 * Today: I will shift my focus towards the front-end development of the web application. Using HTML and CSS, I will begin coding the necessary components to create an engaging and user-friendly interface. To enhance my skills in this area, I plan to continue watching tutorial videos that provide deeper insights into front-end development.
-Blockers: There are currently no blockers
+* Blockers: There are currently no blockers
 
 Noshin - Reports:
-* Yesterday: Learning about Web application with Python. Watched several tutorials and videos. 
-* Today: Start working with "User Story". Trying to to learn how to create a proper user story and how to write it and its criteria. 
+* Yesterday: Learning about Web applications with Python. Watched several tutorials and videos. 
+* Today: Start working with "User Story". Trying to learn how to create a proper user story and how to write it and its criteria. 
 
-sahar_report:
-* yesterday : I have a very good progress in python classes and CSS.
-* today : I try to learning code of HTML and have a meeting with my friends to speak more about diagrams.
-*No blockers 
+Sahar_report:
+* Yesterday: I have very good progress in Python classes and CSS.
+* Today: I try to learn the code of HTML and have a meeting with my friends to speak more about diagrams.
+* No blockers 
+
+Leila-Reports
+
+* Yesterday: Improvements in how to find coding connections and try to implement some parts for Epic 1.
+* Today: Discuss with groupmates to find some solutions to the issues. I'm going to watch some videos on the backend part to improve my coding skill.
 
 
 ### Sprint1, day 5
@@ -130,22 +140,25 @@ SCRUM Master: Leila
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Di - Reports:
-* Yesterday: was completing the information store method by using sqlite3 package
+* Yesterday: was completing the information store method by using the sqlite3 package
 * Today: trying to display the customize packages order information in the .html form; adjusting the displaying effect on the website. 
 * Blockers: database method, sqlite3 package learning.
 
 Sahar - reports:
-* we have the meeting today and discuss about to write the report, 
-and also a bit discuss about our template,
-and speak about our sprint 1 
+* We have the meeting today and discuss about to write the report, and also a bit discuss about our template, and speak about our sprint 1 
 
 Noshin - reports:
-* Today: We have decided to complete the Epic 1 and Epic 4 for Sprint1 and divided tasks accordingly. 
+* Today: We have decided to complete Epic 1 and Epic 4 for Sprint 1 and divided tasks accordingly. 
 
 Melika - Reports:
 * Yesterday: I encountered an error while attempting to run and test my HTML and CSS code. However, I sought assistance from a team member and managed to resolve the issue. 
 * Today: Try to start reading some resources about UML and draw our project UML
 * Blockers: Some errors in HTML CSS code.
+
+Leila -Reports:
+* Yesterday: Begin working on displaying the details of a specific travel package  
+* Today: I cannot do much because I have classes all day.
+* Blockers: I try to run pip in Python according to the videos that I am learning, but I got errors 
 
 ### Sprint1, day 6
 Date: 23/05/25
@@ -162,19 +175,23 @@ Noshin - Reports:
 * Yesterday: Drew the UML class diagram of Epic1 (Package Management).
 * Today: Start implementing the backend code of Epic1. 
 
-sahar reports:
-* yesterday : we have group meeting to talk about project.
-*today : me and my friends try to drawing diagram UML and also study more about frontend.
+Sahar reports:
+* Yesterday: we have a group meeting to talk about the project.
+* Today: me and my friends try to drawing diagram UML and also study more about frontend.
 * No blockers
 
 Di - Reports:
 * Yesterday: information store method completion, the home website displaying effect adjustment.
-* Today: building method about customize packages modifying in 'PackageManage' class. Perfect the Package representation effect on the homepage 'index.html'
+* Today: building method about customize packages modifying in the 'PackageManage' class. Perfect the Package representation effect on the homepage 'index.html'
 * Blockers: the frustration about making the link between the searching function and the displayed packages.
 
 Melika - Reports:
 * Yesterday: Implemented enhancements and optimizations to the Python backend code, along with leveraging UML resources and collaborating with Lucichart, to improve the overall development process.
-* Today: Developing a method within the 'PackageManager' class to customize package modifications.
+* Today: Develop a method within the 'PackageManager' class to customize package modifications.
+
+Leila-Reports:
+* Yesterday: I couldn't do much because I had classes all day.
+* Today: Revise some parts in the backend code for Epic 1 and 4. Keep learning Python code and Flask.
 
 
 ### Sprint1, day 7
@@ -193,8 +210,8 @@ Noshin - Reports:
 * Today: Implementing the frontend code with HTML and CSS. 
 
 
-sahar _report:
-* today : we have meeting and talk about frontend 
+Sahar _report:
+* Today: we have a meeting and talk about frontend 
 
 Di - Reports:
 * Yesterday: was doing modify method creation, and the pre-made packages displaying.
@@ -204,6 +221,11 @@ Di - Reports:
 Melika - Reports:
 * Yesterday: have been working on creating a method to handle package modifications and to improve the display of homepage.
 * Today: developing a search function.
+
+Leila - Reports:
+* Yesterday: Completed the main parts of Epic 1 and 4 in the backend. 
+* Today: Work on integrating the frontend search form with the backend routes.
+
 
 ### Sprint1, day 8
 Date: 23/05/27
@@ -229,6 +251,11 @@ Melika - Reports:
 * Today: We are engaging in communication with our team members, discussing the reports, and commencing the process of writing.
 *Blockers: We are unsure about the structure to follow when writing our retrospective report.
 
+Leila - Reports:
+* Yesterday: Integrated the frontend search form with the backend routes.
+* Today: Discuss about the UML chart with teammates and how to write a sprint 1 review. Preparing the initial draft for the sprint review 1. Also, Continue working on the modification functionality and handle form submissions.
+
+ 
 ### Sprint1, day 9
 Date: 23/05/28
 
@@ -250,3 +277,6 @@ Di - report:
 Melika - Reports:
 * Yesterday: communication with our team members about reports.
 * Today: making improvements and working on writing the reports.
+
+Leila -Report:
+* Yesterday: Complete the sprint review draft and discuss it with members to understand the mistakes. 
