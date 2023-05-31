@@ -289,7 +289,9 @@ Melika - Reports:
 * Today: making improvements and working on writing the reports.
 
 sahar_ reports:
+
 *yesterday: learn about data base and double check the code structure
+
 *today: write the report , check UML , make some changes in the main code
 
 Leila -Report:
