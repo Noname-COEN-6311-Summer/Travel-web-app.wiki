@@ -146,6 +146,7 @@ Di - Reports:
 
 Sahar - reports:
 * We have the meeting today and discuss about to write the report, and also a bit discuss about our template, and speak about our sprint 1 
+*tomorrow I want to learn more about html ,and also read some website about UML
 
 Noshin - reports:
 * Today: We have decided to complete Epic 1 and Epic 4 for Sprint 1 and divided tasks accordingly. 
@@ -211,7 +212,10 @@ Noshin - Reports:
 
 
 Sahar _report:
-* Today: we have a meeting and talk about frontend 
+*yesterday : try to learn more about UML diagrams and how to write report as well,
+* Today: we have a meeting and talk about frontend ,i complete the UML diagrams also, and also work with my friend on the coding epic 1 and 4 
+*additional note: check the validation of UML diagrams
+
 
 Di - Reports:
 * Yesterday: was doing modify method creation, and the pre-made packages displaying.
@@ -246,6 +250,12 @@ Noshin - Reports:
 * Yesterday: Met with other teammates and we have completed implementing the code of Epic1 and Epic4. 
 * Today: We had an online meeting where we discussed writing our Sprint 1 project report. I am working on writing the retrospective report.
 
+sahar _ reports:
+* yesterday : finish the UML diagrams , finish coding epic 1 and 4 ,find some good website for studying about frontend Started to read them 
+*today: Discuss the database structure with the team and make any necessary adjustments.
+* No blockers
+* additional note : double check the code structure 
+
 Melika - Reports:
 * Yesterday: We have reviewed each other's code for epic 1 and 4, and we have merged them together. The merged code has been uploaded to the wiki for documentation.
 * Today: We are engaging in communication with our team members, discussing the reports, and commencing the process of writing.
@@ -277,6 +287,10 @@ Di - report:
 Melika - Reports:
 * Yesterday: communication with our team members about reports.
 * Today: making improvements and working on writing the reports.
+
+sahar_ reports:
+*yesterday: learn about data base and double check the code structure
+*today: write the report , check UML , make some changes in the main code
 
 Leila -Report:
 * Yesterday: Complete the sprint review draft and discuss it with members to understand the mistakes. 
