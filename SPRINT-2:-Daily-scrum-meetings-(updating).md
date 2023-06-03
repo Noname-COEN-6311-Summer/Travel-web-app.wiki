@@ -49,13 +49,13 @@ Noshin - Reports:
 * Today: Identifying the possible necessary steps to complete the process and drawing the Activity Diagram.
 * Blockers: None
 
-### Sprint2, day 2
+### Sprint2, day 4
 
 Date: 23/06/02
 
 Location: Google meeting
 
-Project: Sprint 1
+Project: Sprint 2
 
 SCRUM Master: Leila
 
