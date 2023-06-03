@@ -25,6 +25,7 @@ Project: Sprint 2
 SCRUM Master: Leila
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
+
 Noshin - Reports:
 * Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
 * Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
@@ -42,6 +43,11 @@ Project: Sprint 2
 SCRUM Master: Leila
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Noshin - Reports:
+* Yesterday: Drew the System Context Diagram.
+* Today: Identifying the possible necessary steps to complete the process and drawing the Activity Diagram.
+* Blockers: None
 
 ### Sprint2, day 2
 
