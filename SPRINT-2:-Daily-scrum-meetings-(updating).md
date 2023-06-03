@@ -61,5 +61,8 @@ SCRUM Master: Noshin
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
-
+Noshin - Reports:
+* Yesterday: Drew the Activity Diagram.
+* Today: Rewriting and updating the user stories. Drawing the Use Case Diagram according to the user story. 
+* Blockers: None
 
