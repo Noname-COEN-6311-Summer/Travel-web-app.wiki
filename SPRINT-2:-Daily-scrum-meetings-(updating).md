@@ -66,3 +66,14 @@ Noshin - Reports:
 * Today: Rewriting and updating the user stories. Drawing the Use Case Diagram according to the user story. 
 * Blockers: None
 
+### Sprint2, day 5
+
+Date: 23/06/03
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
