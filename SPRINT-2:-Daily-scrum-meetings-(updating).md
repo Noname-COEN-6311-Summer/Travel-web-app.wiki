@@ -22,7 +22,7 @@ Location: Google meeting
 
 Project: Sprint 2
 
-SCRUM Master: Leila
+SCRUM Master: Noshin
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
@@ -40,7 +40,7 @@ Location: Google meeting
 
 Project: Sprint 2
 
-SCRUM Master: Leila
+SCRUM Master: Noshin
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
@@ -57,7 +57,7 @@ Location: Google meeting
 
 Project: Sprint 2
 
-SCRUM Master: Leila
+SCRUM Master: Noshin
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
