@@ -31,6 +31,10 @@ Noshin - Reports:
 * Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
 * Blockers: None
 
+Di - Reports:
+* Today: building users (agents and customers) accounts information, storing accounts information, and registration functionality.
+* Blockers: None
+
 
 ### Sprint2, day 3
 
@@ -47,6 +51,11 @@ Attendance: Leila, Sahar, Melika, Noshin, Di
 Noshin - Reports:
 * Yesterday: Drew the System Context Diagram.
 * Today: Identifying the possible necessary steps to complete the process and drawing the Activity Diagram.
+* Blockers: None
+
+Di - Reports:
+* Yesterday: was doing Epic 6, the parts that relate to users accounts, registration functionality.
+* Today: creating log in/log out, and password reset functionalities.
 * Blockers: None
 
 ### Sprint2, day 4
@@ -66,6 +75,11 @@ Noshin - Reports:
 * Today: Rewriting and updating the user stories. Drawing the Use Case Diagram according to the user story. 
 * Blockers: None
 
+Di - Reports:
+* Yesterday: was creating log in/log out and password resetting functionalities of Epic 6.
+* Today: creating user's profile that connects user's name and booking information.
+* Blockers: the information of booking cannot be displayed in the customer's profile properly.
+
 ### Sprint2, day 5
 
 Date: 23/06/03
@@ -77,3 +91,59 @@ Project: Sprint 2
 SCRUM Master: Leila
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Di - Report:
+* Yesterday: had generally finished the functionalities in Epic 6
+* Today: start doing Epic 2 that relates to booking management, realizing booking function of feature packages and customize packages. Booking information's storage.
+* Blockers: dynamic database for each customer; cancel function of booking information at customer's end can't be realized correctly.
+
+### Sprint2, day 6
+
+Date: 23/06/04
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Di - Report:
+* Yesterday: was realizing booking function of feature and customize packages.
+* Today: building booking check functionality of Agent, such functionality allows agent can browse the booking information from each customer.
+* Blockers: booking information doesn't display correctly in agent's workstation.
+
+### Sprint2, day 7
+
+Date: 23/06/05
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Di - Report:
+* Yesterday: was building functionality about booking checking of Agent class
+* Today: building functionality about modifying customer's booking information in agent's end.
+* Blockers: customer's database hasn't been updated after the agent modified the booking informaiton.
+
+### Sprint2, day 8
+
+Date: 23/06/06
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Di - Report:
+* Yesterday: Booking informatin modifying at Agent's end
+* Today: generally completed the tasks and required functionalities in Epic 2, adjust code structure, and start writing part of the product report.
+* Blockers: database issue
