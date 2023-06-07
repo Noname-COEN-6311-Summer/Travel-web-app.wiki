@@ -159,7 +159,7 @@ Di - Report:
 
 Melika - Reports:
 * Yesterday: developing the agent functionality and making UI adjustments, particularly focusing on CSS modifications across multiple pages.
-* Today:.
+* Today: fine-tuning certain aspects of the user interface as part of our ongoing work.
 * Blockers: None
 
 ### Sprint2, day 8
@@ -180,6 +180,6 @@ Di - Report:
 * Blockers: database issue
 
 Melika - Reports:
-* Yesterday: analyzed requirements, defined functions, and made progress in coding booking management, customization features, and their interfaces. We also debugged code related to Epic 6's page interfaces.
-* Today: We are actively developing the agent functionality component and making necessary adjustments to the user interface of various pages, particularly focusing on CSS modifications.
-* Blockers: facing challenges in correctly positioning the footer.
+* Yesterday: fine-tuning certain aspects of the user interface as part of our ongoing work.
+* Today: working on tasks related to the report, including the sprint review, retrospective review, and test report.
+* Blockers: None
