@@ -113,9 +113,9 @@ Di - Report:
 * Blockers: dynamic database for each customer; cancel function of booking information at customer's end can't be realized correctly.
 
 Melika - Reports:
-* Yesterday: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
-* Today: developing a user profile feature, encompassing both the interface and functionality aspects of the code.
-* Blockers: still facing challenges with merging the code and ensuring its successful execution.
+* Yesterday: We're creating a user profile feature that includes both the interface and functionality aspects.
+* Today: working on Epic 2, which involved analyzing the requirements and determining the functions. Additionally, we made progress in coding the booking management and customization functionalities, as well as their corresponding interfaces. Furthermore, we debugged some code related to the interfaces of pages associated with Epic 6.
+* Blockers: encountered difficulties in correctly implementing the cancellation function for booking information at the customer's end.
 
 ### Sprint2, day 6
 
@@ -134,6 +134,12 @@ Di - Report:
 * Today: building booking check functionality of Agent, such functionality allows agent can browse the booking information from each customer.
 * Blockers: booking information doesn't display correctly in agent's workstation.
 
+Melika - Reports:
+* Yesterday: analyzed requirements, defined functions, and made progress in coding booking management, customization features, and their interfaces. We also debugged code related to Epic 6's page interfaces.
+* Today: We are actively developing the agent functionality component and making necessary adjustments to the user interface of various pages, particularly focusing on CSS modifications.
+* Blockers: facing challenges in correctly positioning the footer.
+ 
+
 ### Sprint2, day 7
 
 Date: 23/06/05
@@ -151,6 +157,11 @@ Di - Report:
 * Today: building functionality about modifying customer's booking information in agent's end.
 * Blockers: customer's database hasn't been updated after the agent modified the booking informaiton.
 
+Melika - Reports:
+* Yesterday: developing the agent functionality and making UI adjustments, particularly focusing on CSS modifications across multiple pages.
+* Today:.
+* Blockers: None
+
 ### Sprint2, day 8
 
 Date: 23/06/06
@@ -167,3 +178,8 @@ Di - Report:
 * Yesterday: Booking informatin modifying at Agent's end
 * Today: generally completed the tasks and required functionalities in Epic 2, adjust code structure, and start writing part of the product report.
 * Blockers: database issue
+
+Melika - Reports:
+* Yesterday: analyzed requirements, defined functions, and made progress in coding booking management, customization features, and their interfaces. We also debugged code related to Epic 6's page interfaces.
+* Today: We are actively developing the agent functionality component and making necessary adjustments to the user interface of various pages, particularly focusing on CSS modifications.
+* Blockers: facing challenges in correctly positioning the footer.
