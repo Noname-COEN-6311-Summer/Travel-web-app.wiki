@@ -44,6 +44,7 @@ sahar _ reports:
 
 
 *Yesterday: Commenced work on the product report by outlining the system overview, including details such as the system's name, description, and user goals.
+
 *Today: Continuing the task of finalizing the system overview in the product report, ensuring it provides a comprehensive description of the system's features and objectives.
 
 
@@ -79,6 +80,7 @@ sahar _reports:
 
 
 *Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
+
 *Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
 
 
@@ -113,6 +115,7 @@ sahar_reports:
 
 
 *Yesterday: Successfully initiated the use case diagram, identifying and documenting the main use cases within our system.
+
 *Today: Currently focused on finalizing the use case diagram, ensuring all actors, use cases, and their relationships are accurately represented. Reviewing both the basic and alternative flows for each use case
 
 
@@ -141,6 +144,7 @@ Melika - Reports:
 sahar_reports:
 
 *Yesterday: Completed the use case diagram, meticulously capturing all main use cases and their respective flows within the system.
+
 *Today: Currently working on wireframes for the main use cases, aiming to create intuitive visual representations that accurately portray the user interface and user interactions.
 
 
@@ -169,6 +173,7 @@ Melika - Reports:
 sahar _ reports:
 
 *Yesterday: Made progress in wireframing the main use cases, ensuring they effectively depict the user interface and flow.
+
 *Today: Focusing on the functional and deployment views in the software architecture, specifying the system's functional components and their interrelationships
 
  
@@ -199,6 +204,7 @@ sahar _ reports:
 
 
 *Yesterday: Continued working on the functional and deployment views in the software architecture, refining the representation of components and their relationships.
+
 *Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
 
 
@@ -229,4 +235,5 @@ sahar_ reports:
 
 
 *Yesterday: Gathered feedback from the team on the software architecture views and made necessary improvements.
+
 *Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
