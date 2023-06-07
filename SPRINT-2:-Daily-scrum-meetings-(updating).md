@@ -35,6 +35,11 @@ Di - Reports:
 * Today: building users (agents and customers) accounts information, storing accounts information, and registration functionality.
 * Blockers: None
 
+Melika - Reports:
+* Yesterday: In our project planning meeting, we discussed and allocated tasks for sprint 2 among team members.
+* Today: During the project planning meeting, we identified the tasks for Epic 6. These tasks include defining all classes and their respective functionalities, working on the registration process, and developing the HTML/CSS code for two pages: the navigation bar and the home page.
+* Blockers: None
+
 
 ### Sprint2, day 3
 
@@ -58,6 +63,11 @@ Di - Reports:
 * Today: creating log in/log out, and password reset functionalities.
 * Blockers: None
 
+Melika - Reports:
+* Yesterday: During our project planning meeting, we focused on defining the requirements for Epic 6, which primarily involved user accounts, registration, and the associated interface code. 
+* Today: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
+* Blockers: facing challenges with merging the code and ensuring its successful execution.
+
 ### Sprint2, day 4
 
 Date: 23/06/02
@@ -80,6 +90,11 @@ Di - Reports:
 * Today: creating user's profile that connects user's name and booking information.
 * Blockers: the information of booking cannot be displayed in the customer's profile properly.
 
+Melika - Reports:
+* Yesterday: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
+* Today: developing a user profile feature, encompassing both the interface and functionality aspects of the code.
+* Blockers: still facing challenges with merging the code and ensuring its successful execution.
+
 ### Sprint2, day 5
 
 Date: 23/06/03
@@ -96,6 +111,11 @@ Di - Report:
 * Yesterday: had generally finished the functionalities in Epic 6
 * Today: start doing Epic 2 that relates to booking management, realizing booking function of feature packages and customize packages. Booking information's storage.
 * Blockers: dynamic database for each customer; cancel function of booking information at customer's end can't be realized correctly.
+
+Melika - Reports:
+* Yesterday: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
+* Today: developing a user profile feature, encompassing both the interface and functionality aspects of the code.
+* Blockers: still facing challenges with merging the code and ensuring its successful execution.
 
 ### Sprint2, day 6
 
