@@ -40,6 +40,11 @@ Melika - Reports:
 * Today: During the project planning meeting, we identified the tasks for Epic 6. These tasks include defining all classes and their respective functionalities, working on the registration process, and developing the HTML/CSS code for two pages: the navigation bar and the home page.
 * Blockers: None
 
+sahar _ reports:
+*Yesterday: Commenced work on the product report by outlining the system overview, including details such as the system's name, description, and user goals.
+*Today: Continuing the task of finalizing the system overview in the product report, ensuring it provides a comprehensive description of the system's features and objectives.
+
+
 
 ### Sprint2, day 3
 
@@ -68,6 +73,11 @@ Melika - Reports:
 * Today: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
 * Blockers: facing challenges with merging the code and ensuring its successful execution.
 
+sahar _reports:
+*Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
+*Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
+
+
 ### Sprint2, day 4
 
 Date: 23/06/02
@@ -95,6 +105,11 @@ Melika - Reports:
 * Today: developing a user profile feature, encompassing both the interface and functionality aspects of the code.
 * Blockers: still facing challenges with merging the code and ensuring its successful execution.
 
+sahar_reports:
+*Yesterday: Successfully initiated the use case diagram, identifying and documenting the main use cases within our system.
+*Today: Currently focused on finalizing the use case diagram, ensuring all actors, use cases, and their relationships are accurately represented. Reviewing both the basic and alternative flows for each use case
+
+
 ### Sprint2, day 5
 
 Date: 23/06/03
@@ -117,6 +132,12 @@ Melika - Reports:
 * Today: working on Epic 2, which involved analyzing the requirements and determining the functions. Additionally, we made progress in coding the booking management and customization functionalities, as well as their corresponding interfaces. Furthermore, we debugged some code related to the interfaces of pages associated with Epic 6.
 * Blockers: encountered difficulties in correctly implementing the cancellation function for booking information at the customer's end.
 
+sahar_reports:
+
+*Yesterday: Completed the use case diagram, meticulously capturing all main use cases and their respective flows within the system.
+*Today: Currently working on wireframes for the main use cases, aiming to create intuitive visual representations that accurately portray the user interface and user interactions.
+
+
 ### Sprint2, day 6
 
 Date: 23/06/04
@@ -138,6 +159,12 @@ Melika - Reports:
 * Yesterday: analyzed requirements, defined functions, and made progress in coding booking management, customization features, and their interfaces. We also debugged code related to Epic 6's page interfaces.
 * Today: We are actively developing the agent functionality component and making necessary adjustments to the user interface of various pages, particularly focusing on CSS modifications.
 * Blockers: facing challenges in correctly positioning the footer.
+
+sahar _ reports:
+
+*Yesterday: Made progress in wireframing the main use cases, ensuring they effectively depict the user interface and flow.
+*Today: Focusing on the functional and deployment views in the software architecture, specifying the system's functional components and their interrelationships
+
  
 
 ### Sprint2, day 7
@@ -162,6 +189,11 @@ Melika - Reports:
 * Today: fine-tuning certain aspects of the user interface as part of our ongoing work.
 * Blockers: None
 
+sahar _ reports:
+*Yesterday: Continued working on the functional and deployment views in the software architecture, refining the representation of components and their relationships.
+*Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
+
+
 ### Sprint2, day 8
 
 Date: 23/06/06
@@ -183,3 +215,8 @@ Melika - Reports:
 * Yesterday: fine-tuning certain aspects of the user interface as part of our ongoing work.
 * Today: working on tasks related to the report, including the sprint review, retrospective review, and test report.
 * Blockers: None
+
+
+sahar_ reports;
+*Yesterday: Gathered feedback from the team on the software architecture views and made necessary improvements.
+*Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
