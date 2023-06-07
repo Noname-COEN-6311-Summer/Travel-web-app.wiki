@@ -41,6 +41,8 @@ Melika - Reports:
 * Blockers: None
 
 sahar _ reports:
+
+
 *Yesterday: Commenced work on the product report by outlining the system overview, including details such as the system's name, description, and user goals.
 *Today: Continuing the task of finalizing the system overview in the product report, ensuring it provides a comprehensive description of the system's features and objectives.
 
@@ -74,6 +76,8 @@ Melika - Reports:
 * Blockers: facing challenges with merging the code and ensuring its successful execution.
 
 sahar _reports:
+
+
 *Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
 *Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
 
@@ -106,6 +110,8 @@ Melika - Reports:
 * Blockers: still facing challenges with merging the code and ensuring its successful execution.
 
 sahar_reports:
+
+
 *Yesterday: Successfully initiated the use case diagram, identifying and documenting the main use cases within our system.
 *Today: Currently focused on finalizing the use case diagram, ensuring all actors, use cases, and their relationships are accurately represented. Reviewing both the basic and alternative flows for each use case
 
@@ -190,6 +196,8 @@ Melika - Reports:
 * Blockers: None
 
 sahar _ reports:
+
+
 *Yesterday: Continued working on the functional and deployment views in the software architecture, refining the representation of components and their relationships.
 *Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
 
@@ -217,6 +225,8 @@ Melika - Reports:
 * Blockers: None
 
 
-sahar_ reports;
+sahar_ reports:
+
+
 *Yesterday: Gathered feedback from the team on the software architecture views and made necessary improvements.
 *Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
