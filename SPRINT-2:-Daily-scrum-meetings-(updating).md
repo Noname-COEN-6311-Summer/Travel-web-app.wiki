@@ -210,6 +210,9 @@ sahar _ reports:
 
 * Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
 
+Noshin - reports:
+* Yesterday: Developing the front end and making User Interface adjustments. 
+* Today: Updating certain aspects of the user interface.
 
 ### Sprint2, day 8
 
@@ -240,6 +243,9 @@ sahar_ reports:
 
 * Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
 
+Noshin - Reports:
+* Yesterday: worked on the front end of sprint 2.
+* Today: Merging and updating works of sprint 2 with sprint 1.
 
 ### Sprint2, day 9
 
@@ -258,7 +264,7 @@ Noshin - Report:
 * Today: 
 
 
-### Sprint2, day 9
+### Sprint2, day 10
 
 Date: 23/06/08
 
