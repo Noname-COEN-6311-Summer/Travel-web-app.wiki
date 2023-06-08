@@ -78,7 +78,6 @@ Melika - Reports:
 
 sahar _reports:
 
-
 *Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
 
 *Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
@@ -143,9 +142,9 @@ Melika - Reports:
 
 sahar_reports:
 
-*Yesterday: Completed the use case diagram, meticulously capturing all main use cases and their respective flows within the system.
+* Yesterday: Completed the use case diagram, meticulously capturing all main use cases and their respective flows within the system.
 
-*Today: Currently working on wireframes for the main use cases, aiming to create intuitive visual representations that accurately portray the user interface and user interactions.
+* Today: Currently working on wireframes for the main use cases, aiming to create intuitive visual representations that accurately portray the user interface and user interactions.
 
 Noshin - Report:
 * Yesterday: Listed the functionalities of Epic 2.
@@ -175,9 +174,9 @@ Melika - Reports:
 
 sahar _ reports:
 
-*Yesterday: Made progress in wireframing the main use cases, ensuring they effectively depict the user interface and flow.
+* Yesterday: Made progress in wireframing the main use cases, ensuring they effectively depict the user interface and flow.
 
-*Today: Focusing on the functional and deployment views in the software architecture, specifying the system's functional components and their interrelationships
+* Today: Focusing on the functional and deployment views in the software architecture, specifying the system's functional components and their interrelationships
 
 Noshin - Report:
 * Yesterday: Implemented the backend of Epic 2. Did the coding for customized packages.
@@ -207,10 +206,9 @@ Melika - Reports:
 
 sahar _ reports:
 
+* Yesterday: Continued working on the functional and deployment views in the software architecture, refining the representation of components and their relationships.
 
-*Yesterday: Continued working on the functional and deployment views in the software architecture, refining the representation of components and their relationships.
-
-*Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
+* Today: Conducting an internal review of the software architecture views and seeking feedback from the team for further improvements.
 
 
 ### Sprint2, day 8
@@ -238,7 +236,40 @@ Melika - Reports:
 
 sahar_ reports:
 
+* Yesterday: Gathered feedback from the team on the software architecture views and made necessary improvements.
 
-*Yesterday: Gathered feedback from the team on the software architecture views and made necessary improvements.
+* Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
 
-*Today: Finalizing the class diagram, ensuring it comprehensively represents the classes, attributes, and relationships within the system.
+
+### Sprint2, day 9
+
+Date: 23/06/07
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Noshin - Report:
+* Yesterday: 
+* Today: 
+
+
+### Sprint2, day 9
+
+Date: 23/06/08
+
+Location: Google meeting
+
+Project: Sprint 2
+
+SCRUM Master: Leila
+
+Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Noshin - Report:
+* Yesterday: 
+* Today: 
