@@ -147,6 +147,9 @@ sahar_reports:
 
 *Today: Currently working on wireframes for the main use cases, aiming to create intuitive visual representations that accurately portray the user interface and user interactions.
 
+Noshin - Report:
+* Yesterday: Listed the functionalities of Epic 2.
+* Today: Started implementing the backend with Python and Flask of Epic 2 for sprint 2.
 
 ### Sprint2, day 6
 
@@ -176,7 +179,9 @@ sahar _ reports:
 
 *Today: Focusing on the functional and deployment views in the software architecture, specifying the system's functional components and their interrelationships
 
- 
+Noshin - Report:
+* Yesterday: Implemented the backend of Epic 2. Did the coding for customized packages.
+* Today: Trying to build the booking check functionality.
 
 ### Sprint2, day 7
 
