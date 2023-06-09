@@ -5,12 +5,27 @@ Team member: Leila, Sahar, Melika, Noshin, Di
 Date: 10/10/23
 
 ### What went well:
+1- We have effectively finished Epics 1, 2, 4, and 6 which encompassed package management, custom package creation, user account management, and booking management. These accomplishments showcase advancements in implementing essential functionalities for the travel booking system. 
+2- We have drawn UML, activity, and context diagrams to visualize the system's structure and workflow. These diagrams provide a comprehensive understanding of the system's components, their interconnections, and the overall process flow. They serve as valuable documentation for future development and maintenance purposes.
 
 ### What can be improved:
+1- Password Reset: In the password reset functionality, there is no save button available. This oversight should be addressed to allow users to save their new passwords after resetting. Implementing a save button will enhance the user experience and ensure that password changes are properly recorded.
+2- Account Creation Differentiation: Currently, there is no clear differentiation between creating an account as an agent or a customer in the first page. It is important to distinguish between these two types of users during the account creation process. Adding appropriate options or fields to specify whether the user is an agent or a customer will prevent confusion and ensure accurate user categorization.
+3- Non-functional Cancel Button: The cancel button in the customer account section is not functional at the moment. It is crucial to fix this issue, as customers should have the ability to cancel their bookings if necessary. Implementing the cancel button functionality will enhance the user's control over their bookings and improve overall customer satisfaction.
+4- There are missing class definitions such as "Flight" and "Hotel" in the main code. These classes are essential for representing flights and hotels within the travel booking system. Their absence hinders the system's functionality related to package management and booking creation. The inclusion of these class definitions is necessary to ensure the system accurately represents and handles flights and hotels in the booking process.
 
 ### Actions to enhance the team's efficiency:
+Bug Tracking and Prioritization: This will help the team address critical problems promptly and efficiently. Prioritizing bugs based on their impact and severity will ensure that the most significant issues are resolved first.
+
+Regular Code Reviews:  we conduct regular code reviews within the team to identify and address potential issues, code inconsistencies, and quality improvements. Code reviews promote collaboration, and knowledge sharing, and maintain coding standards throughout the project.
 
 
 ### Identify improvements for the next sprint (Retrospective goals):
+
+Improved Error Handling: Enhance error handling to provide meaningful and user-friendly error messages. Clear error messages will help users understand the issue at hand and take appropriate action.
+
+Refinement of User Roles: Implement a more refined user role system to differentiate between customers and agents. This will enable role-specific functionality and ensure appropriate access and permissions for each user type.
+
+Complete Functionalities: Address the remaining issues such as the missing save button for password reset and the non-functional cancel button in the customer account section. Completing these functionalities will improve the overall user experience and system usability.
 
 ### Cycle time:
