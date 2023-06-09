@@ -261,7 +261,12 @@ Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Report:
 * Yesterday: 
-* Today: 
+* Today:
+ 
+Melika - Reports:
+* Yesterday: engaged in tasks associated with the report, which involve conducting the sprint review, retrospective review, and test report. + debugging for footer 
+* Today: add additional pages in the footer section and write their corresponding HTML code.
+* Blockers: None
 
 
 ### Sprint2, day 10
@@ -279,3 +284,8 @@ Attendance: Leila, Sahar, Melika, Noshin, Di
 Noshin - Report:
 * Yesterday: 
 * Today: 
+
+Melika - Reports:
+* Yesterday: add additional pages in the footer section and write their corresponding HTML code.+ debuging 
+* Today: focusing on merging the codes together and troubleshooting specific CSS code that pertains to the pages (customize packages)
+* Blockers: None
