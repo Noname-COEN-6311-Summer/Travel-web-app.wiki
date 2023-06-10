@@ -40,14 +40,16 @@ Melika - Reports:
 * Today: During the project planning meeting, we identified the tasks for Epic 6. These tasks include defining all classes and their respective functionalities, working on the registration process, and developing the HTML/CSS code for two pages: the navigation bar and the home page.
 * Blockers: None
 
-sahar _ reports:
-
+Sahar _ reports:
 
 *Yesterday: Commenced work on the product report by outlining the system overview, including details such as the system's name, description, and user goals.
 
 *Today: Continuing the task of finalizing the system overview in the product report, ensuring it provides a comprehensive description of the system's features and objectives.
 
-
+Leila-Reports
+* Yesterday:  We discussed the allocated tasks and specify the deadline for some of them.
+* Today: Draw and provide the context and activity diagrams for the project. Edit the diagrams on Lucid Chart.
+* Blockers: None
 
 ### Sprint2, day 3
 
@@ -76,12 +78,15 @@ Melika - Reports:
 * Today: We covered the remaining functionality of Epic 6, including the login and password features, along with their respective HTML code.
 * Blockers: facing challenges with merging the code and ensuring its successful execution.
 
-sahar _reports:
+Sahar _reports:
 
 *Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
 
 *Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
 
+Leila-Reports:
+*Yesterday: Draw and edit the context and activity charts. 
+*Today: Complete the UML charts and work on the front-end of the Epic 6 with HTML. 
 
 ### Sprint2, day 4
 
@@ -110,8 +115,7 @@ Melika - Reports:
 * Today: developing a user profile feature, encompassing both the interface and functionality aspects of the code.
 * Blockers: still facing challenges with merging the code and ensuring its successful execution.
 
-sahar_reports:
-
+Sahar_reports:
 
 *Yesterday: Successfully initiated the use case diagram, identifying and documenting the main use cases within our system.
 
