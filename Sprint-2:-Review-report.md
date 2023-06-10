@@ -8,7 +8,7 @@ Date: 08/09/23
 In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had completed the both of them, i.e. epic 2, and 6. 
 
 | Sprint 2 | Epic 2 | Epic 6|
-| -------- | ------------- |
+| -------- | ------ | ------|
 | Front-end| done| done |
 | Back-end | done| done |
 
