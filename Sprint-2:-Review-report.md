@@ -12,6 +12,15 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 | Front-end| Done| Done |
 | Back-end | Done| Done |
 
+
+### Key Deliverables:
+The key deliverables for Sprint 2 included:
+
+Completed tasks for Epics 2, 3, and 6
+UML, activity, context diagrams and workflow
+Bug fixes and improvements based on the retrospective report
+
+
 ### Team Feedback:
 * The team highlighted the importance of dedicating sufficient time and resources to quality assurance activities. It was suggested that we allocate more time for testing and bug fixing to ensure a higher level of product quality. This feedback emphasizes the need to prioritize quality assurance efforts within the development process.
 
