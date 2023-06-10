@@ -260,8 +260,8 @@ SCRUM Master: Leila
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Report:
-* Yesterday: 
-* Today:
+* Yesterday: Merged codes of Sprint 1 and 2.
+* Today: Got some errors in our merged backed code. Debugging the code. 
  
 Melika - Reports:
 * Yesterday: engaged in tasks associated with the report, which involve conducting the sprint review, retrospective review, and test report. + debugging for footer 
@@ -282,8 +282,8 @@ SCRUM Master: Leila
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Report:
-* Yesterday: 
-* Today: 
+* Yesterday: Tried to find the errors.
+* Today: Fixing the errors we got and working on the database
 
 Melika - Reports:
 * Yesterday: add additional pages in the footer section and write their corresponding HTML code.+ debuging 
