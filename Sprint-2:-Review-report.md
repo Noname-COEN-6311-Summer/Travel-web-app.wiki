@@ -16,9 +16,9 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 ### Key Deliverables:
 The key deliverables for Sprint 2 included:
 
-Completed tasks for Epics 2, 3, and 6
-UML, activity, context diagrams and workflow
-Bug fixes and improvements based on the retrospective report
+* Completed tasks for Epics 2, 3, and 6
+* UML, activity, context diagrams and workflow
+* Bug fixes and improvements based on the retrospective report
 
 
 ### Team Feedback:
