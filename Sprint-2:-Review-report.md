@@ -25,7 +25,11 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 * Number of Days and Nights in Customized Packages: The number of days and nights for travel is not specified in customized packages. This information is essential for customers to make informed decisions. We need to update the system to display the duration for each package.
 
 ### Requirements have been met:
-
+| Epic 2: Booking Management  | Epic 6: User Account Management |
+| ------------- | ------------- |
+| Search and select travel packages  | Users can register and create their accounts by using their preferred password and username  |
+| Enter the information for customized packages, like destination, hotel, flight, activity, and departure date  | User interface is created where users can observe their booking history and modify them if they want.  |
+| Enable to manage to check booking status, and all user reservations are listed||
 ### Burn-down chart of Sprint 2
 <img width="771" alt="Screenshot 2023-06-10 at 3 17 59 AM" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/c2201103-ca53-45d3-a1f2-061af9aba9a4">
 
