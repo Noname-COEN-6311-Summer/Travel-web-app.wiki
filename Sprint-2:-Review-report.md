@@ -8,6 +8,12 @@ Date: 08/09/23
 In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had completed the both of them, i.e. epic 2, and 6. 
 
 ### Team Feedback:
+* The team highlighted the importance of dedicating sufficient time and resources to quality assurance activities. It was suggested that we allocate more time for testing and bug fixing to ensure a higher level of product quality. This feedback emphasizes the need to prioritize quality assurance efforts within the development process.
+
+* The other one was regarding the need for more comprehensive and up-to-date documentation. It was suggested that we allocate time to update the project documentation and technical specifications. This feedback aims to improve the clarity and accessibility of project-related information.
+
+
+### Changes and adjustments needed:
 * In the first page for login, instead of reset part, we should use forgot password. So that the system asks the security question and email of the customer to verify it and then open the reset password page. 
 
 * Reset Part: The "Save" button is missing in the change password feature within the reset section. This needs to be addressed to ensure users can save their updated password successfully.
@@ -18,8 +24,6 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 
 * Number of Days and Nights in Customized Packages: The number of days and nights for travel is not specified in customized packages. This information is essential for customers to make informed decisions. We need to update the system to display the duration for each package.
 
-### Changes and adjustments needed:
-* 
 ### Requirements have been met:
 
 ### Burn-down chart of Sprint 2
