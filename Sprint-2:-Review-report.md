@@ -7,6 +7,11 @@ Date: 08/09/23
 ### Complete tasks:
 In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had completed the both of them, i.e. epic 2, and 6. 
 
+| Sprint 2 | Epic 2 | Epic 6|
+| -------- | ------------- |
+| Front-end| done| done |
+| Back-end | done| done |
+
 ### Team Feedback:
 * The team highlighted the importance of dedicating sufficient time and resources to quality assurance activities. It was suggested that we allocate more time for testing and bug fixing to ensure a higher level of product quality. This feedback emphasizes the need to prioritize quality assurance efforts within the development process.
 
