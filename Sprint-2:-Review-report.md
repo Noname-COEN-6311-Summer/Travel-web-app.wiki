@@ -5,7 +5,7 @@ Team member: Leila, Sahar, Melika, Noshin, Di
 Date: 06/09/23
 
 ### Complete tasks:
-
+In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had completed the both of them, i.e. epic 2, and 6. 
 
 ### Team Feedback:
 * In the first page for login, instead of reset part, we should use forgot password. So that the system asks the security question and email of the customer to verify it and then open the reset password page. 
