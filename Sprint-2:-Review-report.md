@@ -17,6 +17,9 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 
 * The other one was regarding the need for more comprehensive and up-to-date documentation. It was suggested that we allocate time to update the project documentation and technical specifications. This feedback aims to improve the clarity and accessibility of project-related information.
 
+## **Progress Updates:**
+During Sprint 2, the team successfully completed Epics 2, 3, and 6. The tasks related to booking management, agent management, and user account management were implemented according to the defined requirements. The team also created UML, activity, and context diagrams to document the system's structure and workflow. Additionally, bug fixes and improvements were identified and addressed based on the retrospective report.
+
 
 ### Changes and adjustments needed:
 * In the first page for login, instead of reset part, we should use forgot password. So that the system asks the security question and email of the customer to verify it and then open the reset password page. 
