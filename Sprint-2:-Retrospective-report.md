@@ -32,7 +32,4 @@ Refinement of User Roles: Implement a more refined user role system to different
 
 Complete Functionalities: Address the remaining issues such as the missing save button for password reset and the non-functional cancel button in the customer account section. Completing these functionalities will improve the overall user experience and system usability.
 
-### Burndown Chart:
-
-
 ### Cycle time:
