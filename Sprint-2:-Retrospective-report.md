@@ -18,6 +18,8 @@ Date: 10/10/23
 
 4- There are missing class definitions such as "Flight" and "Hotel" in the main code. These classes are essential for representing flights and hotels within the travel booking system. Their absence hinders the system's functionality related to package management and booking creation. The inclusion of these class definitions is necessary to ensure the system accurately represents and handles flights and hotels in the booking process.
 
+5- The system lacks specifications for the number of days and nights included in each travel package. This information is crucial for customers to make informed decisions. Moreover, the final information displayed to customers should include the price of the selected options, ensuring transparency and clarity.
+
 ### Actions to enhance the team's efficiency:
 Bug Tracking and Prioritization: This will help the team address critical problems promptly and efficiently. Prioritizing bugs based on their impact and severity will ensure that the most significant issues are resolved first.
 
