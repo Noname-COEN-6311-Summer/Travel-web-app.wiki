@@ -80,13 +80,13 @@ Melika - Reports:
 
 Sahar _reports:
 
-*Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
+* Yesterday: Successfully completed the system overview section in the product report, while also gathering relevant information about the external entities and systems.
 
-*Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
+* Today: Currently focused on creating the system context model, aiming to visually represent the interactions between our system and the identified external entities and systems
 
 Leila-Reports:
-*Yesterday: Draw and edit the context and activity charts. 
-*Today: Complete the UML charts and work on the front-end of the Epic 6 with HTML. 
+* Yesterday: Draw and edit the context and activity charts. 
+* Today: Complete the UML charts and work on the front-end of the Epic 6 with HTML. 
 
 ### Sprint2, day 4
 
