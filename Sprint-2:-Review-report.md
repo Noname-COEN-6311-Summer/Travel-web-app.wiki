@@ -38,6 +38,11 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 ### Burn-down chart of Sprint 2
 <img width="771" alt="Screenshot 2023-06-10 at 3 17 59 AM" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/c2201103-ca53-45d3-a1f2-061af9aba9a4">
 
+# **Risks and Dependencies:**
+The risks identified for Sprint 2 included technical issues leading to booking errors or data loss, and the possibility of an inefficient booking modification or cancellation process. Mitigation plans were defined to minimize these risks, such as implementing error handling mechanisms, conducting thorough testing, and designing an intuitive user interface for booking modifications and cancellations.
+
+
+
 ### Consideration of the next steps
 * Update and revise the functionality in Package Management Epic 2 while pursuing Sprint 3.
 
