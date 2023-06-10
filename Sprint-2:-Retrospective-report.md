@@ -35,4 +35,5 @@ Refinement of User Roles: Implement a more refined user role system to different
 Complete Functionalities: Address the remaining issues such as the missing save button for password reset and the non-functional cancel button in the customer account section. Completing these functionalities will improve the overall user experience and system usability.
 
 ### Cycle time:
+Sprint Timeline :  12 days 
 ![WhatsApp Image 2023-06-10 at 3 30 52 PM](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/dd209457-a403-4f78-b770-36253eb9efc9)
