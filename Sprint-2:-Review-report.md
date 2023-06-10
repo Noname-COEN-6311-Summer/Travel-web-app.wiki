@@ -2,7 +2,7 @@
 
 Team member: Leila, Sahar, Melika, Noshin, Di
 
-Date: 06/09/23
+Date: 08/09/23
 
 ### Complete tasks:
 In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had completed the both of them, i.e. epic 2, and 6. 
