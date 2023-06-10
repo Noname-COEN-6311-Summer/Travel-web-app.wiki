@@ -47,7 +47,3 @@ In sprint 2, the epic 2, 3, 6 are selected as the mission. The team had complete
 
 * Collaborate closely with the team to promptly address any issues that arise during development
 
-
-
-
-The next steps after Sprint 2 will involve addressing the identified areas for improvement, including fixing the non-functional cancel button, implementing the save button for password reset, and including necessary class definitions in the code. The team will also focus on enhancing error handling, refining the user role system, and completing the remaining functionalities outlined in the retrospective report. Regular code reviews, bug tracking, and ongoing performance evaluation will continue to ensure the project's progress and success.
