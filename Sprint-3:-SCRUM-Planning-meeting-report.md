@@ -46,11 +46,25 @@ Note: Each member is part of the developers who are responsible for project’s 
 
 
 ## INFORMATION FOR SPRINT 3
-This section introduces the tasks the team plans to complete during the sprint 1. The epics selected to complete during the sprint 1 is discussed firstly; and then a tasks estimation is introduced; furthermore, the working schedule of each team member is made, and individual tasks is assigned as well; at last, a risks estimation is described.
+This section introduces the tasks the team plans to complete during the sprint 3. The epics selected to complete during the sprint 3 is discussed firstly; and then a tasks estimation is introduced; furthermore, the working schedule of each team member is made, and individual tasks is assigned as well; at last, a risks estimation is described.
 ### 2.1 Tasks Estimation
 table 3. Tasks estimation
 
-<img width="596" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/fb0a29cc-6311-4e4f-a79c-b061b7c9b4bc">
+|Item ID | Story|Estimation time by member (hrs)| Estimated time to complete (hrs)|Priority|
+| -----| ------ | ------|------|------|
+| Epic 3|Within the Agent Management, includes developing classes and features to handle agent-related tasks. This contains creating agent representation, implementing account management, generating booking reports, and facilitating notifications to customers and agents. |Melika: 22
+Noshin:19
+Di: 19
+Sahar: 19
+Leila: 20
+ |19.8|5|
+|Epic 5|The story of this epic is to provide customers with a seamless and secure payment experience, including the ability to enter payment information during the booking process, receive confirmation of successful payment and booking, and ensure the protection of sensitive payment data. |Melika: 21
+Noshin: 19
+Di: 21
+Sahar: 21
+Leila: 22
+ |20.8|6|
+
 
 ### Working Schedule
 Table 4. Team member's working schedule (hrs/day)
