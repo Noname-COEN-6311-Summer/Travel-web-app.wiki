@@ -69,14 +69,17 @@ Table 6. risk estimation
 
 ![risk](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/5e7fcd84-9468-4082-8d46-105d3b1a5680)
 
-## LIST OF TOOLS & LEARNING
-Setup tools:
-Here, the tools for each part in the project are identified. Although, they may be changed as the project goes further.
-* Programming language: Python
-* Backend Frameworks: Python and Flask or Django
-* Frontend Frameworks: HTML, CSS, Java Script Database: MySQL
-* IDEs: Pycharm
-* Communication: GitHub, What’s app, Google meeting
+## List of Tools & Learning
 
-Learning:
-To gain a better grasp of the project requirements, we will leverage educational platforms like Udemy, along with conducting extensive research on platforms such as Stack Overflow and other pertinent resources. These efforts will assist us in enhancing our coding skills and obtaining a more comprehensive understanding of Scrum and project management.
+### Setup Tools
+Here, we identify the tools for each part in the project. Although, we may change it as our project go further.
+
+Programming language: Python
+Backend Frameworks: Python and Flask 
+Frontend Frameworks: HTML, CSS
+Database: SQLite3
+IDEs: Pycharm
+Communication: GitHub
+
+### Learning
+We will enhance our understanding of project requirements by utilizing educational platforms like Udemy and YouTube, while also conducting thorough research on Stack Overflow and other relevant resources. This will aid us in improving our coding skills and gaining a deeper insight into Scrum and project management. 
