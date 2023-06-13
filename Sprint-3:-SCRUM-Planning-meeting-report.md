@@ -17,6 +17,7 @@ General information contains the project description, epics analysis, and the te
 A ‘Concordia Travel Web Application’ is required in this project. The project requires the team to realize these functions: customers can create their own travelling packages that includes different components; allows customers to browse and book travel packages that includes flights, hotels, and activities; the system allows customers to create their own accounts, review and modify their bookings when they have a need.
 ### Epics Analysis
 Within this section, the conversation revolved around the remaining epics (epic 3 and epic 5), assessing their difficulty levels, determining their priority, and assigning sprints to each respective epic. The table below presents a visual representation of this information.
+![sprint3-table1](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/0f942526-2a05-426a-a7c3-5ea84929280e)
 
 |Epics | Difficulty level | Priority| Sprint|
 | -----| ------ | ------|------|
