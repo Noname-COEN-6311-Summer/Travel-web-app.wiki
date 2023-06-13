@@ -41,7 +41,7 @@ Below is the table about the information of each team member:
 |Di|Implementation Manager|Responsible for the overall of the team's implementation work and ensure that the coding and commenting standards are proper and they are being followed|
 |Sahar|Quality Manager|Responsible for the quality of all the testing and test- related work for the project|
 |Leila|Support Manager|The job is to ensure that every team member has the proper tools and supports and knows how to use these materials correctly|
-|Note: Each member is part of the developers who are responsible for project’s code implementation.|
+Note: Each member is part of the developers who are responsible for project’s code implementation.
 
 
 ## INFORMATION FOR SPRINT 3
