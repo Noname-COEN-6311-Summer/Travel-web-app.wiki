@@ -1,6 +1,6 @@
 # SPRINT 3: Daily scrum meetings (updating)
-### Sprint2, day 1
-Date: 23/05/30
+### Sprint3, day 1
+Date: 23/06/13
 
 Location: Studying room, 8th floor, Hall building
 
