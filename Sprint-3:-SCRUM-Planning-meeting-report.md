@@ -80,7 +80,7 @@ Backend Frameworks: Python and Flask
 
 Frontend Frameworks: HTML, CSS
 
-Database: SQLite3
+Database: SQLAlchemy
 
 IDEs: Pycharm
 
