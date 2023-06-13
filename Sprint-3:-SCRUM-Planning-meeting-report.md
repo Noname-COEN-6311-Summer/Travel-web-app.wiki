@@ -63,8 +63,7 @@ Table 5. Sprint backlog and tasks
 |Item ID | User Story |Task| Estimated time |Deadline| Responsible member|
 | -----| ------ | ------|------|------|------|
 |Epic 3|- As an agent manager, I want to create agent accounts with unique login credentials, assigning them specific roles and permissions.<br />
-- As an agent manager, I want to access reports on bookings and revenue to monitor agent performance and overall business metrics.<br />
-- As an agent manager, I want to send notifications to customers and agents regarding booking confirmations, modifications, or cancellations.<br />|Create a user interface that allows the agent manager to generate unique login credentials for agent accounts and assign them specific roles and permissions, ensuring proper validation and secure storage of account information within the system.|6|23/06/15|Melika,<br /> Leila|
+- As an agent manager, I want to access reports on bookings and revenue to monitor agent performance and overall business metrics.<br />- As an agent manager, I want to send notifications to customers and agents regarding booking confirmations, modifications, or cancellations.<br />|Create a user interface that allows the agent manager to generate unique login credentials for agent accounts and assign them specific roles and permissions, ensuring proper validation and secure storage of account information within the system.|6|23/06/15|Melika,<br /> Leila|
 
 |Epic 5|
 
