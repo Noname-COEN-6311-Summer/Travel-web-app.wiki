@@ -34,7 +34,15 @@ Motto: Innovation in motion
 Goals: To create a user-friendly web travel application that allows customers to customize their dream vacations.
 Below is the table about the information of each team member:
 
-<img width="599" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/b683f6e8-1c71-489e-a392-4e9962407c43">
+|Name| Role | Description|
+| -----| ------ | ------|
+| Melika|Scrum Master |Team leader and has responsibilities for planning and helping the developers follow the process |
+|Noshin|Design Manager|Responsible for the quality of the team's design work and track the design work and ensure that all appropriate design standards are being met and the designs are properly recorded|
+|Di|Implementation Manager|Responsible for the overall of the team's implementation work and ensure that the coding and commenting standards are proper and they are being followed|
+|Sahar|Quality Manager|Responsible for the quality of all the testing and test- related work for the project|
+|Leila|Support Manager|The job is to ensure that every team member has the proper tools and supports and knows how to use these materials correctly|
+|Note: Each member is part of the developers who are responsible for project’s code implementation.|
+
 
 ## INFORMATION FOR SPRINT 3
 This section introduces the tasks the team plans to complete during the sprint 1. The epics selected to complete during the sprint 1 is discussed firstly; and then a tasks estimation is introduced; furthermore, the working schedule of each team member is made, and individual tasks is assigned as well; at last, a risks estimation is described.
