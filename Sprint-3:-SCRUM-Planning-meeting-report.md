@@ -17,7 +17,6 @@ General information contains the project description, epics analysis, and the te
 A ‘Concordia Travel Web Application’ is required in this project. The project requires the team to realize these functions: customers can create their own travelling packages that includes different components; allows customers to browse and book travel packages that includes flights, hotels, and activities; the system allows customers to create their own accounts, review and modify their bookings when they have a need.
 ### Epics Analysis
 Within this section, the conversation revolved around the remaining epics (epic 3 and epic 5), assessing their difficulty levels, determining their priority, and assigning sprints to each respective epic. The table below presents a visual representation of this information.
-![sprint3-table1](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/0f942526-2a05-426a-a7c3-5ea84929280e)
 
 |Epics | Difficulty level | Priority| Sprint|
 | -----| ------ | ------|------|
@@ -61,11 +60,9 @@ table 3. Tasks estimation
 ### Sprint Backlog & Assigning Tasks
 Table 5. Sprint backlog and tasks
 
-|Item ID | User Story |Task| Estimated time |Deadline| Responsible member|
-| -----| ------ | ------|------|------|------|
-|Epic 3|- As an agent manager, I want to create agent accounts with unique login credentials, assigning them specific roles and permissions.<br />- As an agent manager, I want to access reports on bookings and revenue to monitor agent performance and overall business metrics.<br />- As an agent manager, I want to send notifications to customers and agents regarding booking confirmations, modifications, or cancellations.|Create a user interface that allows the agent manager to generate unique login credentials for agent accounts and assign them specific roles and permissions, ensuring proper validation and secure storage of account information within the system. <br /> - Implement a reporting functionality that grants the agent manager access to comprehensive reports on bookings and revenue, enabling them to monitor agent performance, analyze business metrics, and make informed decisions for enhancing overall operations. <br /> -Develop a notification system that empowers the agent manager to send automated notifications to customers and agents regarding booking confirmations, modifications, or cancellations, ensuring timely and accurate communication through appropriate channels (such as email or SMS) while maintaining meticulous tracking and logging of sent notifications.|6 <br />7 <br /> 6.5|23/06/15<br />23/06/15<br />23/06/15|Melika,<br /> Leila|
+![3](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/58c97454-e251-4ffa-931d-526fea7e5451)
+![5](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/a2d181b2-36cc-4345-aeba-175a7b93a06c)
 
-|Epic 5|
 
 ### Risk Estimation
 Table 6. risk estimation
