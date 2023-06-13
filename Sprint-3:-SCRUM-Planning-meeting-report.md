@@ -53,7 +53,7 @@ table 3. Tasks estimation
 |Item ID | Story|Estimation time by member (hrs)| Estimated time to complete (hrs)|Priority|
 | -----| ------ | ------|------|------|
 | Epic 3|Within the Agent Management, includes developing classes and features to handle agent-related tasks. This contains creating agent representation, implementing account management, generating booking reports, and facilitating notifications to customers and agents. |Melika: 22\
-Noshin:19\ Di: 19 \ Sahar: 19\  Leila: 20 |19.8|5|
+Noshin:19<br> Di: 19 \ Sahar: 19\  Leila: 20 |19.8|5|
 |Epic 5|The story of this epic is to provide customers with a seamless and secure payment experience, including the ability to enter payment information during the booking process, receive confirmation of successful payment and booking, and ensure the protection of sensitive payment data. |Melika: 21\ Noshin: 19\  Di: 21\ Sahar: 21\ Leila: 22 |20.8|6|
 
 
