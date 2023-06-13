@@ -75,10 +75,15 @@ Table 6. risk estimation
 Here, we identify the tools for each part in the project. Although, we may change it as our project go further.
 
 Programming language: Python
+
 Backend Frameworks: Python and Flask 
+
 Frontend Frameworks: HTML, CSS
+
 Database: SQLite3
+
 IDEs: Pycharm
+
 Communication: GitHub
 
 ### Learning
