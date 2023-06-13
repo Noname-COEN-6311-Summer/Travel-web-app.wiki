@@ -67,7 +67,7 @@ Table 5. Sprint backlog and tasks
 ### Risk Estimation
 Table 6. risk estimation
 
-<img width="686" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/63250600-774b-4a57-a577-447ab8344236">
+![risk](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/5e7fcd84-9468-4082-8d46-105d3b1a5680)
 
 ## LIST OF TOOLS & LEARNING
 Setup tools:
