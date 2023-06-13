@@ -20,10 +20,12 @@ Within this section, the conversation revolved around the remaining epics (epic 
 
 |Epics | Difficulty level | Priority| Sprint|
 | -----| ------ | ------|------|
-| Package Management| Done| Done |
-| Booking Management | Done| Done |
-|Agent Management|
-
+| Package Management|2 |1st |1|
+| Booking Management |3 |4rd |2|
+|Agent Management|2 |5st |3|
+|Custom Package Creation|2 |2nd |1|
+|Payment Processing|3|6th |3|
+|User Account Management|1 |3th |2|
 
 <head>
 
