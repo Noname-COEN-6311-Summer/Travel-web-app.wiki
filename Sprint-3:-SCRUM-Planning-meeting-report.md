@@ -56,15 +56,17 @@ table 3. Tasks estimation
 |Epic 5|The story of this epic is to provide customers with a seamless and secure payment experience, including the ability to enter payment information during the booking process, receive confirmation of successful payment and booking, and ensure the protection of sensitive payment data. |Melika: 21<br /> Noshin: 19<br />  Di: 21<br /> Sahar: 21<br /> Leila: 22 |20.8|6|
 
 
-### Working Schedule
-Table 4. Team member's working schedule (hrs/day)
-
-<img width="622" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/cef6d645-787f-447f-9325-486d934022df">
 
 ### Sprint Backlog & Assigning Tasks
 Table 5. Sprint backlog and tasks
 
-<img width="688" alt="image" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/133293025/80b4b9dd-8091-4f9a-b2f5-8cc37602843b">
+|Item ID | User Story |Task| Estimated time |Deadline| Responsible member|
+| -----| ------ | ------|------|------|------|
+|Epic 3|- As an agent manager, I want to create agent accounts with unique login credentials, assigning them specific roles and permissions.<br />
+- As an agent manager, I want to access reports on bookings and revenue to monitor agent performance and overall business metrics.<br />
+- As an agent manager, I want to send notifications to customers and agents regarding booking confirmations, modifications, or cancellations.<br />|Create a user interface that allows the agent manager to generate unique login credentials for agent accounts and assign them specific roles and permissions, ensuring proper validation and secure storage of account information within the system.|6|23/06/15|Melika,<br /> Leila|
+
+|Epic 5|
 
 ### Risk Estimation
 Table 6. risk estimation
