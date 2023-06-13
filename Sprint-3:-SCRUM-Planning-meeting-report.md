@@ -1,6 +1,6 @@
 # (S1PM) Sprint 3: SCRUM Planning meeting report
 Notes:
-1. Meeting time: Thursday 2:30 pm – 3:30 pm, 23/06/12.
+1. Meeting time: Monday 2:30 pm – 3:30 pm, 23/06/12.
 2. Meeting location: studying room, floor 8, Hall building
 3. Meeting participants: Leila, Melika, Sahar, Noshin, Di
 ## INTRODUCTION
