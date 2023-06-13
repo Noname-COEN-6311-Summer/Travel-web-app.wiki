@@ -60,7 +60,7 @@ table 3. Tasks estimation
 ### Sprint Backlog & Assigning Tasks
 Table 5. Sprint backlog and tasks
 
-![3](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/58c97454-e251-4ffa-931d-526fea7e5451)
+![3](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/53851af4-9f7e-45f7-9e40-f88874b41840)
 ![5](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/49749128/a2d181b2-36cc-4345-aeba-175a7b93a06c)
 
 
