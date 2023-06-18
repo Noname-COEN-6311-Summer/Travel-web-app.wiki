@@ -14,7 +14,7 @@ In sprint 3, the epic ,, are selected as the mission. The team had completed the
 
 
 ### Key Deliverables:
-The key deliverables for Sprint 2 included:
+The key deliverables for Sprint 3 included:
 
 * Completed tasks for Epics ,, and 
 * UML, activity, context diagrams and workflow
