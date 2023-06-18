@@ -42,21 +42,21 @@ During Sprint 3, the team successfully completed Epics 2, 3, and 6. The tasks re
 * Number of Days and Nights in Customized Packages: The number of days and nights for travel is not specified in customized packages. This information is essential for customers to make informed decisions. We need to update the system to display the duration for each package.
 
 ### Requirements have been met:
-| Epic 2: Booking Management  | Epic 6: User Account Management |
+| Epic :   | Epic :  |
 | ------------- | ------------- |
-| Search and select travel packages  | Users can register and create their accounts by using their preferred password and username  |
-| Enter the information for customized packages, like destination, hotel, flight, activity, and departure date  | User interface is created where users can observe their booking history and modify them if they want.  |
-| Enable to manage to check booking status, and all user reservations are listed||
+| ....  | .... |
+| ..  |. . |
+|...||
 ### Burn-down chart of Sprint 2
 <img width="771" alt="Screenshot 2023-06-10 at 3 17 59 AM" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/c2201103-ca53-45d3-a1f2-061af9aba9a4">
 
 ### **Risks and Dependencies:**
-The risks identified for Sprint 2 included technical issues leading to booking errors or data loss, and the possibility of an inefficient booking modification or cancellation process. Mitigation plans were defined to minimize these risks, such as implementing error handling mechanisms, conducting thorough testing, and designing an intuitive user interface for booking modifications and cancellations.
+The risks identified for Sprint 3 included technical issues leading to booking errors or data loss, and the possibility of an inefficient booking modification or cancellation process. Mitigation plans were defined to minimize these risks, such as implementing error handling mechanisms, conducting thorough testing, and designing an intuitive user interface for booking modifications and cancellations.
 
 
 
 ### Consideration of the next steps
-* Update and revise the functionality in Package Management Epic 2 while pursuing Sprint 3.
+* Update and revise the functionality in Package Management Epic  while pursuing Sprint 3.
 
 * Address the identified issues and implement the necessary changes and adjustments in the next sprint.
 
