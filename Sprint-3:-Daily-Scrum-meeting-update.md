@@ -17,7 +17,7 @@ Meeting content:
 
 | Date | Day | Meeting Location | Melika | Noshin | Di | Leila | Sahar |
 | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 14/06/23| 2|  | | Yesterday: All of our team members had a planning meeting where we have made e roadmap of how we are going to complete our tasks for sprint 3.  Today: Working on the database. | | | | |
+| 14/06/23| 2|  | | * Yesterday: All of our team members had a planning meeting where we have made e roadmap of how we are going to complete our tasks for sprint 3.  * Today: Working on the database. | | | | |
 | 15/06/23| 3|  | | | | | | |
 | 16/06/23| 4|  | | | | | | |
 | 17/06/23| 5|  | | | | | | |
