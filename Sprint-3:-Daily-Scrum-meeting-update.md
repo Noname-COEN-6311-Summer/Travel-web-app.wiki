@@ -19,15 +19,15 @@ Meeting content:
 
 | Date | Day | Meeting Location | Hours of work on Avg. | Melika | Noshin | Di | Leila | Sahar |
 | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 14/06/23|### 2|  | 9| |  Yesterday: All of our team members had a planning meeting where we made e roadmap of how we are going to complete our tasks for sprint 3.   Today: Working on the database.| | | | |
-| 15/06/23| 3|  | 7| | Yesterday: Resolve Database issues according to our professor's advice.  Today: Working on Epic 5 Backend| | | | |
-| 16/06/23| 4|  | 6| | Yesterday: Tried to build a scratch of the backend for Epic 5.  Today: we had a google meet meeting. Have brainstormed about designing the functional diagram. 
-| | | | |
-| 17/06/23| 5|  | 6| | Yesterday: Designed the functional diagram on LucidChart.  Today: Working on our backend codes architecture as per the Sprint 1 grading comments.| | | |
-| 18/06/23| 6|  | 8| | Yesterday: Updated the UML class diagram of our project following MVC architecture.  Today: Designing the deployment and sequence diagram.| | | |
-| 19/06/23| 7|  | 8| | | | | |
-| 20/06/23| 8|  | 7| | | | | |
-| 21/06/23| 9|  | 8| | | | | | 
-| 22/06/23| 10| | 9| | | | | |
-| 23/06/23| 11| | 5| | | | | |
+| 14/06/23| 2|  | 9|.... |  Yesterday: All of our team members had a planning meeting where we made e roadmap of how we are going to complete our tasks for sprint 3.   Today: Working on the database.|... | ...| | ...|
+| 15/06/23| 3|  | 7|... | Yesterday: Resolve Database issues according to our professor's advice.  Today: Working on Epic 5 Backend| ....| ...| ...| ....|
+| 16/06/23| 4|  | 6| ...| Yesterday: Tried to build a scratch of the backend for Epic 5.  Today: we had a google meet meeting. Have brainstormed about designing the functional diagram. 
+| ...| ...| ...| ...|
+| 17/06/23| 5|  | 6| ...| Yesterday: Designed the functional diagram on LucidChart.  Today: Working on our backend codes architecture as per the Sprint 1 grading comments.| ...| ...| ...|
+| 18/06/23| 6|  | 8| ...| Yesterday: Updated the UML class diagram of our project following MVC architecture.  Today: Designing the deployment and sequence diagram.| ...| ...| ...|
+| 19/06/23| 7|  | 8| ...| Yesterday: Designed the deployment and sequence diagram. Today: Implementing the backend following MVC architecture.| ...| ...| ...|
+| 20/06/23| 8|  | 7| ...| | ...| ...| ...|
+| 21/06/23| 9|  | 8| ...| | ...| ...| ...|
+| 22/06/23| 10| | 9| ...| | ...| ...| ...| 
+| 23/06/23| 11| | 5| ...| | ...| ...| ...|
 
