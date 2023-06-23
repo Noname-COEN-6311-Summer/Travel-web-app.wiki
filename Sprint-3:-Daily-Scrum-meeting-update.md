@@ -15,7 +15,7 @@ Meeting content:
 * Learning materials confirmation and discussion.
 
 | Melika | Noshin | Di | Leila | Sahar |
-| -------- | ------ | ------|
+| -------- | ------ | ------ | ------ | ------ |
 | | |  | | |
 |  | |  | | |
 
