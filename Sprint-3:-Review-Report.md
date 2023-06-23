@@ -47,7 +47,9 @@ Almost all of the requirements were done in this sprint. Although some changes a
 | Epic :  Agent Management | Epic : Payment Processing |
 | ------------- | ------------- |
 |Generate reports on bookings and revenue | Integrated a payment processing API, such as STRIPE, into the system |
-|Ability to create, modify, and deactivate accounts as needed| Users receive an error notification when they enter an incorrect card number during the payment process |
+|Ability to create, modify, and deactivate accounts as needed| Created a user-friendly payment experience |
+|Ability to view customer booking profiles, and send messages to them |Users receive an error notification when they enter an incorrect card number during the payment process|
+
 ### Burn-down chart of Sprint 3
 <img width="753" alt="Burndown 3" src="https://github.com/Noname-COEN-6311-Summer/Travel-web-app/assets/58959257/ae166cfd-1f89-416b-a59f-292e2d2feec3">
 
