@@ -48,4 +48,7 @@ Refinement of User Roles:
 * EP5/ T2 : Design an automated email notification system to send confirmation messages to customers once their payment is successfully processed. Generate booking records that include payment details and booking information to be included in the confirmation email. Implement a notification mechanism to alert administrators or agents about successful payment and booking.
 
 * EP5/ T3 : Research and evaluate different payment processing APIs, such as STRIPE, to determine the most suitable option for the travel booking system. Integrate the chosen payment processing API into the system, ensuring proper configuration and communication between.
+
 Reports and Presentation:  Product report, Scrum planning meeting report, Review report, Retrospective report, Daily scrum meetings, Test Report, presentation.
+
+Bug fixing: Related bug to Epic 2 and 6 – structure of our code - 
