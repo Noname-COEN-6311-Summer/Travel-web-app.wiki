@@ -5,9 +5,9 @@ Team member: Leila, Sahar, Melika, Noshin, Di
 Date: 23/10/23
 
 ### What went well:
-1- 
+1- We have effectively finished all Epics which encompassed package management, booking management,  agent management, custom package creation, payment processing, and user account management. These accomplishments showcase advancements in implementing essential functionalities for the travel booking system.
 
-2-
+2-  We have drawn UML, activity, and context, use case, wireframe, sequence, deployment diagrams to visualize the system's structure and workflow.
 
 ### What can be improved:
 1- 
