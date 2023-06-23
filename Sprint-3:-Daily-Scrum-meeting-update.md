@@ -27,8 +27,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday:
-* Today: 
+* Yesterday: All of our team members had a planning meeting where we have made e roadmap of how we are going to complete our tasks for sprint 3.
+* Today: Working on the database.
 
 
 ### Sprint3, day 3
@@ -44,8 +44,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: 
-* Today: 
+* Yesterday: Resolve Database issues according to our professor's advice.
+* Today: Working on Epic 5 Backend. 
 
 ### Sprint3, day 4
 
@@ -58,6 +58,10 @@ Project: Sprint 3
 SCRUM Master: Melika
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
+
+Noshin - Reports:
+* Yesterday: Tried to build a scratch of the backend for Epic 5.
+* Today: we had a google meet meeting. Have brainstormed about designing the functional diagram. 
 
 
 
