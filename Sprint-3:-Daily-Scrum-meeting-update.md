@@ -12,21 +12,22 @@ Absent: none
 Meeting content: 
 * Project launching!
 * Completed the planning meeting report.
-* Assign the specific tasks of the sprint 2 project to each team member.
+* Assign the specific tasks of the sprint 3 project to each team member.
 * Learning materials confirmation and discussion.
 
 | Date | Day | Meeting Location | Melika | Noshin | Di | Leila | Sahar |
 | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 14/06/23| 2|  | | |
-| 15/06/23| 3|  | | |
-| 16/06/23| 4|  | | |
-| 17/06/23| 5|  | | |
-| 18/06/23| 6|  | | |
-| 19/06/23| 7|  | | |
-| 20/06/23| 8|  | | |
-| 21/06/23| 9|  | | |
-| 22/06/23| 10|  | | |
-| 23/06/23| 11|  | | |
+| 14/06/23| 2|  | | * Yesterday: All of our team members had a planning meeting where we have made e roadmap of how we are going to complete our tasks for sprint 3.
+* Today: Working on the database. | | | | |
+| 15/06/23| 3|  | | | | | | |
+| 16/06/23| 4|  | | | | | | |
+| 17/06/23| 5|  | | | | | | |
+| 18/06/23| 6|  | | | | | | |
+| 19/06/23| 7|  | | | | | | |
+| 20/06/23| 8|  | | | | | | |
+| 21/06/23| 9|  | | | | | | | 
+| 22/06/23| 10| | | | | | | |
+| 23/06/23| 11| | | | | | | |
 
 ### Sprint3, day 2
 
