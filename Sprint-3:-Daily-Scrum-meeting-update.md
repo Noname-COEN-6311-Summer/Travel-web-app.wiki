@@ -14,8 +14,8 @@ Meeting content:
 * Assign the specific tasks of the sprint 2 project to each team member.
 * Learning materials confirmation and discussion.
 
-| Melika | Noshin | Di | Leila | Sahar |
-| -------- | ------ | ------ | ------ | ------ |
+| Date | Melika | Noshin | Di | Leila | Sahar |
+| -------- | ------ | ------ | ------ | ------ | ------ |
 | | |  | | |
 |  | |  | | |
 
