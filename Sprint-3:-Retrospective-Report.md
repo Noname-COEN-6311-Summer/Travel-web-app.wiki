@@ -35,6 +35,8 @@ Refinement of User Roles:
 ### Cycle time:
 
 
+
+
 * EP2/ T: Implement a user interface that enables the booking manager to select customers, choose travel packages, and enter booking dates, ensuring validation of inputs and creation of a new booking record in the system based on the provided information. 
 * EP2/ T2: Design a user interface that allows the booking manager to search and select a specific booking, providing functionality to update travel dates, add or remove components (flights, hotels, activities), and modify customer details, while ensuring data validation and synchronization across relevant modules.
 * EP2/ T3: Develop a dashboard or listing view that presents all customer bookings with pertinent details (e.g., status, dates, components), enabling the manager to check booking status, handle modifications or cancellations according to policy, and generate reports based on specific criteria such as booking dates, customer information, or package types.
