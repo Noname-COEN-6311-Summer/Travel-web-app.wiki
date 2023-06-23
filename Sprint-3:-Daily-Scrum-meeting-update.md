@@ -15,8 +15,8 @@ Meeting content:
 * Assign the specific tasks of the sprint 3 project to each team member.
 * Learning materials confirmation and discussion.
 
-| Date | Day | Meeting Location | Melika | Noshin | Di | Leila | Sahar |
-| -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| Date | Day | Meeting Location | Hours of work | Melika | Noshin | Di | Leila | Sahar |
+| -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | 14/06/23| 2|  | | Yesterday: All of our team members had a planning meeting where we have made e roadmap of how we are going to complete our tasks for sprint 3.   Today: Working on the database. | | | | |
 | 15/06/23| 3|  | | Yesterday: Resolve Database issues according to our professor's advice.  Today: Working on Epic 5 Backend.| | | | |
 | 16/06/23| 4|  | | | | | | |
