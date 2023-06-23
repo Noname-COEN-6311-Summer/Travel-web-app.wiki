@@ -36,15 +36,12 @@ During Sprint 3, the team successfully completed Epics 2, 3, and 6. The tasks re
 
 
 # Changes and adjustments needed:
-* On the first page for login, instead of the reset part, we should use forgot password. So that the system asks the security question and email of the customer to verify it and then opens the reset password page. 
+Almost all of the requirements for all Epics were done in this sprint. Although some changes are needed.
 
-* Reset Part: The "Save" button is missing in the change password feature within the reset section. This needs to be addressed to ensure users can save their updated passwords successfully.
+* One area that requires attention and improvement on the website is the footer section, specifically the social media links. Currently, the website displays pictures for Twitter, Instagram, and Facebook without providing any direct links to their respective pages.
 
-* Account Creation: The process of creating an account is not clearly specified for differentiating between agent and customer accounts. We need to provide clear instructions or separate interfaces for creating agent and customer accounts.
+* Another aspect that requires attention and enhancement is the messaging system within user profiles. Currently, the system only allows users to send messages to each other within the platform, without providing options for SMS or email communication. However, there is potential to improve this functionality in the future.
 
-* Cancel Button in User Profile: The cancel button in the user profile section is currently not functioning as intended. This issue should be resolved to allow customers to cancel their bookings when needed. Also, it cannot show the price in case of customized packages!
-
-* Number of Days and Nights in Customized Packages: The number of days and nights for travel is not specified in customized packages. This information is essential for customers to make informed decisions. We need to update the system to display the duration for each package.
 
 # Requirements have been met:
 | Epic :   | Epic :  |
