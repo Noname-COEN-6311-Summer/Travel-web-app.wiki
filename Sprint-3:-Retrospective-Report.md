@@ -5,9 +5,11 @@ Team member: Leila, Sahar, Melika, Noshin, Di
 Date: 23/10/23
 
 ### What went well:
-1- We have effectively finished all Epics which encompassed package management, booking management,  agent management, custom package creation, payment processing, and user account management. These accomplishments showcase advancements in implementing essential functionalities for the travel booking system.
+1- The project team effectively developed and implemented the core functionalities outlined in the epics. We have finished all Epics which encompassed package management, booking management,  agent management, custom package creation, payment processing, and user account management. These accomplishments showcase advancements in implementing essential functionalities for the travel booking system.
 
-2-  We have drawn UML, activity, and context, use case, wireframe, sequence, deployment diagrams to visualize the system's structure and workflow.
+2- Customers can easily browse available packages, select components, and complete bookings, while agents can efficiently manage packages and bookings. The intuitive design has contributed to a positive user experience and enhanced user satisfaction.
+
+3-  We have drawn UML, activity, and context, use case, wireframe, sequence, deployment diagrams to visualize the system's structure and workflow.
 
 ### What can be improved:
 1- 
