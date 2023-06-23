@@ -25,7 +25,8 @@ The key deliverables for Sprint 3 included:
 
 * The team emphasized the significance of allocating adequate time and resources for quality assurance tasks. They recommended dedicating more time to testing and resolving bugs to achieve a higher standard of product quality. This feedback underscores the importance of prioritizing quality assurance activities throughout the development process.
 
-* The other one was regarding the need for more comprehensive and up-to-date documentation. It was suggested that we allocate time to update the project documentation and technical specifications. This feedback aims to improve the clarity and accessibility of project-related information.
+* The team raised a point about the requirement for more thorough and current documentation. They recommended setting aside time to update the project documentation and technical specifications. This feedback aims to enhance the clarity and accessibility of information related to the project.
+
 
 # Progress Updates:
 During Sprint 3, the team successfully completed Epics 2, 3, and 6. The tasks related to booking management, agent management, and user account management were implemented according to the defined requirements. The team also created UML, activity, and context diagrams to document the system's structure and workflow. Additionally, bug fixes and improvements were identified and addressed based on the retrospective report.
