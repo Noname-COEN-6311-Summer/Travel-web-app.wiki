@@ -27,6 +27,6 @@ Meeting content:
 | 19/06/23| 7|  | 8| ...| Yesterday: Designed the deployment and sequence diagram. Today: Implementing the backend following MVC architecture.| ...| ...| ...|
 | 20/06/23| 8|  | 7| ...| Yesterday: Started implementing the backend. Today: Continue implementing the backend and also updating the frontend.| ...| ...| ...|
 | 21/06/23| 9|  | 8| ...| Yesterday: Implemented the Backend and re-decorated and updated the front end of our project. Today: Working on our project presentation.| ...| ...| ...|
-| 22/06/23| 10| | 9| ...| Yesterday: Delivered the presentation. Today: Fixing some errors and issues and testing the final product| ...| ...| ...| 
+| 22/06/23| 10| | 9| ...| Yesterday: Delivered the presentation. Today: Fixing some errors and issues and testing the final product and writing the reports.| ...| ...| ...| 
 | 23/06/23| 11| | 5| ...| Yesterday: Tested the final product. Today: Working on the reports.| ...| ...| ...|
 
