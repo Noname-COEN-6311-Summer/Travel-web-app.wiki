@@ -27,8 +27,9 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* 
+* Yesterday:
 * Today: 
+
 
 ### Sprint3, day 3
 
