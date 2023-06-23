@@ -44,7 +44,7 @@ Almost all of the requirements were done in this sprint. Although some changes a
 
 
 # Requirements have been met:
-| Epic :  Agent Management | Epic : Payment Processing |
+| Epic 3:  Agent Management | Epic 5: Payment Processing |
 | ------------- | ------------- |
 |Generate reports on bookings and revenue | Integrated a payment processing API, such as STRIPE, into the system |
 |Ability to create, modify, and deactivate accounts as needed| Created a user-friendly payment experience |
