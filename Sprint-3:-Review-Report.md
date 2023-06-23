@@ -32,7 +32,7 @@ The key deliverables for Sprint 3 included:
 
 
 # Progress Updates:
-During Sprint 3, the team successfully completed Epics 2, 3, and 6. The tasks related to booking management, agent management, and user account management were implemented according to the defined requirements. The team also created UML, activity, and context diagrams to document the system's structure and workflow. Additionally, bug fixes and improvements were identified and addressed based on the retrospective report.
+During Sprint 3, the team successfully completed Epics 3 and 5. The tasks related to Agent management, and user Payment Processing were implemented according to the defined requirements. The team also created UML, activity, and context diagrams to document the system's structure and workflow. Additionally, bug fixes and some improvements have been made to the home page.
 
 
 # Changes and adjustments needed:
@@ -55,15 +55,13 @@ Almost all of the requirements were done in this sprint. Although some changes a
 
 
 # **Risks and Dependencies:**
-The risks identified for Sprint 3 included technical issues leading to booking errors or data loss, and the possibility of an inefficient booking modification or cancellation process. Mitigation plans were defined to minimize these risks, such as implementing error handling mechanisms, conducting thorough testing, and designing an intuitive user interface for booking modifications and cancellations.
+The risks identified for Sprint 3 included integrating a payment processing API, such as STRIPE, which can pose technical challenges and potential compatibility issues. There is a risk of delays or complications during the integration process, which may require additional resources or expertise to resolve. Moreover, there is a risk of payment disputes or chargebacks initiated by customers, which can impact revenue and customer satisfaction. Implementing clear refund policies, and thorough transaction documentation can help mitigate this risk. Furthermore, if the travel booking system needs to integrate with existing legacy systems or third-party applications used by agents, there is a risk of encountering compatibility issues or data synchronization problems.
 
 
 
 # Consideration of the next steps
-* Update and revise the functionality in Package Management Epic while pursuing Sprint 3.
+* Gather feedback from users regarding the implemented functionalities in Epics. Analyze their experiences, pain points, and suggestions to identify areas for improvement. Use this feedback to prioritize future updates and enhancements, ensuring the system aligns with user needs and expectations.
 
-* Address the identified issues and implement the necessary changes and adjustments in the next sprint.
+* Plan for future integrations and expansions to enhance the functionality and scope of the travel booking system. Consider additional services to offer more diverse travel options, such as car rentals or travel insurance.
 
-* Conduct thorough testing to ensure the fixes are functioning correctly and meet the project requirements.
-
-* Collaborate closely with the team to promptly address any issues that arise during development
+* Continuously evaluate market trends and customer demands to identify opportunities
