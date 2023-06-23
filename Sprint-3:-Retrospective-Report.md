@@ -33,8 +33,7 @@ Regular Code Reviews:
 Refinement of User Roles: 
 
 ### Cycle time:
-Sprint Timeline :  12 days 
-![WhatsApp Image 2023-06-10 at 3 30 52 PM](https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/dd209457-a403-4f78-b770-36253eb9efc9)
+
 
 * EP2/ T: Implement a user interface that enables the booking manager to select customers, choose travel packages, and enter booking dates, ensuring validation of inputs and creation of a new booking record in the system based on the provided information. 
 * EP2/ T2: Design a user interface that allows the booking manager to search and select a specific booking, providing functionality to update travel dates, add or remove components (flights, hotels, activities), and modify customer details, while ensuring data validation and synchronization across relevant modules.
