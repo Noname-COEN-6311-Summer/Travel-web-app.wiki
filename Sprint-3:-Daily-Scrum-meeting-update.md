@@ -27,9 +27,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* 
+* Today: 
 
 ### Sprint3, day 3
 
@@ -44,9 +43,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* Yesterday: 
+* Today: 
 
 ### Sprint3, day 4
 
@@ -60,10 +58,7 @@ SCRUM Master: Melika
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
-Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+
 
 ### Sprint3, day 5
 
@@ -78,9 +73,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* Yesterday: 
+* Today: 
 
 ### Sprint3, day 6
 
@@ -94,10 +88,6 @@ SCRUM Master: Melika
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
-Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
 
 ### Sprint3, day 7
 
@@ -112,9 +102,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* Yesterday: 
+* Today: 
 
 ### Sprint3, day 8
 
@@ -129,9 +118,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* Yesterday: 
+* Today: 
 
 ### Sprint3, day 9
 
@@ -145,10 +133,6 @@ SCRUM Master: Melika
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
-Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
 
 ### Sprint3, day 10
 
@@ -163,9 +147,8 @@ SCRUM Master: Melika
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
 Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
+* Yesterday:
+* Today: 
 
 ### Sprint3, day 11
 
@@ -179,7 +162,3 @@ SCRUM Master: Melika
 
 Attendance: Leila, Sahar, Melika, Noshin, Di
 
-Noshin - Reports:
-* Yesterday: We had a project planning meeting where we discussed what we are going to do for sprint 2 and divided the tasks between the team members.
-* Today: Studying about System Context Diagram. Drawing the System context diagram for our project on Lucid Chart.
-* Blockers: None
