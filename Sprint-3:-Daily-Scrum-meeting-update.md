@@ -14,6 +14,11 @@ Meeting content:
 * Assign the specific tasks of the sprint 2 project to each team member.
 * Learning materials confirmation and discussion.
 
+| Melika | Noshin | Di | Leila | Sahar |
+| -------- | ------ | ------|
+| | |  | | |
+|  | |  | | |
+
 ### Sprint3, day 2
 
 Date: 23/06/14
