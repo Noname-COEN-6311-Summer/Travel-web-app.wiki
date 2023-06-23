@@ -53,7 +53,8 @@ During Sprint 3, the team successfully completed Epics 2, 3, and 6. The tasks re
 | ..  |. . |
 |...||
 ### Burn-down chart of Sprint 3
-<img width="760" alt="Burndown3" src="https://github.com/Noname-COEN-6311-Summer/Travel-web-app/assets/58959257/f65ccefd-4580-4606-b5ad-a5e68d9c35dc">
+<img width="753" alt="Burndown 3" src="https://github.com/Noname-COEN-6311-Summer/Travel-web-app/assets/58959257/ae166cfd-1f89-416b-a59f-292e2d2feec3">
+
 
 # **Risks and Dependencies:**
 The risks identified for Sprint 3 included technical issues leading to booking errors or data loss, and the possibility of an inefficient booking modification or cancellation process. Mitigation plans were defined to minimize these risks, such as implementing error handling mechanisms, conducting thorough testing, and designing an intuitive user interface for booking modifications and cancellations.
