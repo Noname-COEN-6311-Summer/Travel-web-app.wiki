@@ -16,13 +16,14 @@ In sprint 3, Epic 3, and 5 are selected as the mission. The team had completed b
 # Key Deliverables:
 The key deliverables for Sprint 3 included:
 
-* Completed tasks for Epics 3, 5, and 
+* Completed tasks for Epics 3, 5 
 * UML, activity, context diagrams, and workflow
-* Bug fixes and improvements based on the retrospective report
+* Bug fixes and some improvements on home page
 
 
 # Team Feedback:
-* The team highlighted the importance of dedicating sufficient time and resources to quality assurance activities. It was suggested that we allocate more time for testing and bug fixing to ensure a higher level of product quality. This feedback emphasizes the need to prioritize quality assurance efforts within the development process.
+
+* The team emphasized the significance of allocating adequate time and resources for quality assurance tasks. They recommended dedicating more time to testing and resolving bugs to achieve a higher standard of product quality. This feedback underscores the importance of prioritizing quality assurance activities throughout the development process.
 
 * The other one was regarding the need for more comprehensive and up-to-date documentation. It was suggested that we allocate time to update the project documentation and technical specifications. This feedback aims to improve the clarity and accessibility of project-related information.
 
