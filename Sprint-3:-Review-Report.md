@@ -12,6 +12,9 @@ In sprint 3, Epic 3, and 5 are selected as the mission. The team had completed b
 | Front-end| Done| Done |
 | Back-end | Done| Done |
 
+# Working Schedule:
+Team member's working schedule (hrs/day)
+![weekly hurs](https://github.com/Noname-COEN-6311-Summer/Travel-web-app/assets/133378388/b55c32f5-5c21-4a92-96f2-bdc3cd1e569f)
 
 # Key Deliverables:
 The key deliverables for Sprint 3 included:
