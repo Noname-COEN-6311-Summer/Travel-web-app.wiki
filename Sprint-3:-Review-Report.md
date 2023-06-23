@@ -5,9 +5,9 @@ Team member: Leila, Sahar, Melika, Noshin, Di
 Date: 20/06/23
 
 # Complete tasks:
-In sprint 3, the epic ,, are selected as the mission. The team had completed the both of them, i.e. epic , and . 
+In sprint 3, Epic 3, and 5 are selected as the mission. The team had completed both of them. 
 
-| Sprint 3 | Epic  | Epic |
+| Sprint 3 | Epic 3 | Epic 5 |
 | -------- | ------ | ------|
 | Front-end| Done| Done |
 | Back-end | Done| Done |
@@ -16,8 +16,8 @@ In sprint 3, the epic ,, are selected as the mission. The team had completed the
 # Key Deliverables:
 The key deliverables for Sprint 3 included:
 
-* Completed tasks for Epics ,, and 
-* UML, activity, context diagrams and workflow
+* Completed tasks for Epics 3, 5, and 
+* UML, activity, context diagrams, and workflow
 * Bug fixes and improvements based on the retrospective report
 
 
