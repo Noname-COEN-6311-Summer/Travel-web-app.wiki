@@ -51,14 +51,17 @@ During Sprint 2, the team successfully completed Epics 2, 3, and 6. The tasks re
 <img width="771" alt="Screenshot 2023-06-10 at 3 17 59 AM" src="https://github.com/Noname-COEN-6311-Summer/travel-web-application/assets/58959257/c2201103-ca53-45d3-a1f2-061af9aba9a4">
 
 ### **Risks and Dependencies:**
-The risks identified for Sprint 3 are included integrating a payment processing API, such as STRIPE, which can pose technical challenges and potential compatibility issues. There is a risk of delays or complications during the integration process, which may require additional resources or expertise to resolve. Moreover, there is a risk of payment disputes or chargebacks initiated by customers, which can impact revenue and customer satisfaction. Implementing clear refund policies, and thorough transaction documentation can help mitigate this risk. Furthermore, if the travel booking system needs to integrate with existing legacy systems or third-party applications used by agents, there is a risk of encountering compatibility issues or data synchronization problems.
+
 
 
 ### Consideration of the next steps
 
-* Gather feedback from users regarding the implemented functionalities in Epics. Analyze their experiences, pain points, and suggestions to identify areas for improvement. Use this feedback to prioritize future updates and enhancements, ensuring the system aligns with user needs and expectations.
+* Address the identified issues and implement the necessary changes and adjustments in the next sprint.
 
-* Plan for future integrations and expansions to enhance the functionality and scope of the travel booking system. Consider additional services to offer more diverse travel options, such as car rentals or travel insurance.
+* Conduct thorough testing to ensure the fixes are functioning correctly and meet the project requirements.
 
-* Continuously evaluate market trends and customer demands to identify opportunities
+* Collaborate closely with the team to promptly address any issues that arise during development.
+
+* Continuously communicate with stakeholders and gather feedback to refine the application's functionality and user experience.
+
 
