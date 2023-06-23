@@ -5,6 +5,7 @@ Date: 23/06/13
 Location: Studying room, 8th floor, Hall building
 
 Attendances: Leila, Sahar, Melika, Noshin, Di
+* Scrum Master: Melika
 
 Absent: none
 
@@ -16,16 +17,16 @@ Meeting content:
 
 | Date | Day | Meeting Location | Melika | Noshin | Di | Leila | Sahar |
 | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
-|  | |  | | |
+| | 2|  | | |
+| | 3|  | | |
+| | 4|  | | |
+| | 5|  | | |
+| | 6|  | | |
+| | 7|  | | |
+| | 8|  | | |
+| | 9|  | | |
+| | 10|  | | |
+| | 11|  | | |
 
 ### Sprint3, day 2
 
