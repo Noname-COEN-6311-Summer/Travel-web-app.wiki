@@ -51,7 +51,6 @@ Almost all of the requirements were done in this sprint. Although some changes a
 |Ability to view customer booking profiles, and send messages to them |Users receive an error notification when they enter an incorrect card number during the payment process|
 
 ### Burn-down chart of Sprint 3
-
 <img width="753" alt="Burndown 3" src="https://github.com/Noname-COEN-6311-Summer/Travel-web-app/assets/58959257/ae166cfd-1f89-416b-a59f-292e2d2feec3">
 
 
