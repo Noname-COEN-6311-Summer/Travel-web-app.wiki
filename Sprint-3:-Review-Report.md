@@ -32,7 +32,7 @@ The key deliverables for Sprint 3 included:
 
 
 # Progress Updates:
-During Sprint 3, the team successfully completed Epics 3 and 5. The tasks related to Agent management, and user Payment Processing were implemented according to the defined requirements. The team also created UML, activity, and context diagrams to document the system's structure and workflow. Additionally, bug fixes and some improvements have been made to the home page.
+During Sprint 3, the team successfully completed Epics 3 and 5. The tasks related to Agent management, and user Payment Processing were implemented according to the defined requirements. The team also created functional, and deployment diagrams to document the system's structure and workflow. Additionally, bug fixes and some improvements have been made to the home page.
 
 
 # Changes and adjustments needed:
