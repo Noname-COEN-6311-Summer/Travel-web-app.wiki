@@ -57,4 +57,4 @@ Performance Optimization: Focus on optimizing the system's performance by identi
 
 Reports and Presentation:  Product report, Scrum planning meeting report, Review report, Retrospective report, Daily scrum meetings, Test Report, presentation.
 
-Bug fixing: Related bug to Epic 2 and 6 – structure of our code - 
+Bug fixing: Related bug to Epic 2 and 6 – Modify the structure of our code and architecture, Increasing the appearance of the front end
